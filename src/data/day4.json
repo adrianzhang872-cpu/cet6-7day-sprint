@@ -1,0 +1,452 @@
+[
+  {
+    "id": "d4-01",
+    "word": "implement",
+    "phonetic": "/ˈɪmplɪment/",
+    "pos": "v./n.",
+    "meaning": "实施；执行；工具",
+    "example": "Municipalities need adequate funding to implement waste-sorting regulations effectively.",
+    "exampleCn": "市政当局需要充足的资金来有效实施垃圾分类法规。"
+  },
+  {
+    "id": "d4-02",
+    "word": "enforce",
+    "phonetic": "/ɪnˈfɔːs/",
+    "pos": "v.",
+    "meaning": "强制执行；实施；强迫",
+    "example": "Traffic cameras help authorities enforce speed limits around school zones.",
+    "exampleCn": "交通摄像头帮助当局在学校周边区域强制执行限速规定。"
+  },
+  {
+    "id": "d4-03",
+    "word": "rectify",
+    "phonetic": "/ˈrektɪfaɪ/",
+    "pos": "v.",
+    "meaning": "纠正；矫正；修复",
+    "example": "The company issued a software patch to rectify the billing calculation error.",
+    "exampleCn": "该公司发布了软件补丁以纠正账单计算错误。"
+  },
+  {
+    "id": "d4-04",
+    "word": "remedy",
+    "phonetic": "/ˈremədi/",
+    "pos": "v./n.",
+    "meaning": "补救；纠正；治疗方法",
+    "example": "Targeted tutoring programs can help remedy learning gaps caused by school closures.",
+    "exampleCn": "有针对性的辅导项目有助于弥补因停课造成的学习差距。"
+  },
+  {
+    "id": "d4-05",
+    "word": "circumvent",
+    "phonetic": "/ˌsɜːkəmˈvent/",
+    "pos": "v.",
+    "meaning": "规避；绕过；设法避开",
+    "example": "Some firms attempted to circumvent environmental rules by relocating factories.",
+    "exampleCn": "一些企业试图通过搬迁工厂来规避环保法规。"
+  },
+  {
+    "id": "d4-06",
+    "word": "allocate",
+    "phonetic": "/ˈæləkeɪt/",
+    "pos": "v.",
+    "meaning": "分配；拨出；分派",
+    "example": "The university decided to allocate more scholarships to first-generation college students.",
+    "exampleCn": "该大学决定将更多奖学金分配给第一代大学生。"
+  },
+  {
+    "id": "d4-07",
+    "word": "overhaul",
+    "phonetic": "/ˌəʊvəˈhɔːl/",
+    "pos": "v./n.",
+    "meaning": "彻底改革；大修；全面检查",
+    "example": "Lawmakers proposed a plan to overhaul the outdated vocational training system.",
+    "exampleCn": "立法者提出了一项彻底改革过时职业培训体系的计划。"
+  },
+  {
+    "id": "d4-08",
+    "word": "streamline",
+    "phonetic": "/ˈstriːmlaɪn/",
+    "pos": "v.",
+    "meaning": "精简；使高效；流线化",
+    "example": "Digital portals have streamlined the process of renewing passports and permits.",
+    "exampleCn": "数字门户网站简化了续签护照和许可证的流程。"
+  },
+  {
+    "id": "d4-09",
+    "word": "revamp",
+    "phonetic": "/ˌriːˈvæmp/",
+    "pos": "v./n.",
+    "meaning": "翻新；重整；改造",
+    "example": "The museum plans to revamp its interactive exhibits to attract younger visitors.",
+    "exampleCn": "博物馆计划改造其互动展品以吸引更年轻的游客。"
+  },
+  {
+    "id": "d4-10",
+    "word": "abolish",
+    "phonetic": "/əˈbɒlɪʃ/",
+    "pos": "v.",
+    "meaning": "废除；取消；革除",
+    "example": "Several cities chose to abolish late fees on library books to boost readership.",
+    "exampleCn": "多个城市选择取消图书馆逾期罚款以提升阅读量。"
+  },
+  {
+    "id": "d4-11",
+    "word": "suspend",
+    "phonetic": "/səˈspend/",
+    "pos": "v.",
+    "meaning": "暂停；中止；悬置",
+    "example": "Regulators decided to suspend flight operations until the engine inspection concluded.",
+    "exampleCn": "监管机构决定在发动机检查结束前暂停航班运营。"
+  },
+  {
+    "id": "d4-12",
+    "word": "terminate",
+    "phonetic": "/ˈtɜːmɪneɪt/",
+    "pos": "v.",
+    "meaning": "终止；结束；解雇",
+    "example": "Either party may terminate the lease by giving thirty days' written notice.",
+    "exampleCn": "任何一方均可提前三十天书面通知终止租约。"
+  },
+  {
+    "id": "d4-13",
+    "word": "initiate",
+    "phonetic": "/ɪˈnɪʃieɪt/",
+    "pos": "v.",
+    "meaning": "发起；开始；创始",
+    "example": "Community volunteers helped initiate a neighborhood food-sharing program.",
+    "exampleCn": "社区志愿者协助发起了一项邻里食物共享计划。"
+  },
+  {
+    "id": "d4-14",
+    "word": "expedite",
+    "phonetic": "/ˈekspədaɪt/",
+    "pos": "v.",
+    "meaning": "加快；促进；迅速办理",
+    "example": "Automated customs screening has helped expedite cross-border parcel deliveries.",
+    "exampleCn": "自动化海关筛查有助于加快跨境包裹的派送速度。"
+  },
+  {
+    "id": "d4-15",
+    "word": "consolidate",
+    "phonetic": "/kənˈsɒlɪdeɪt/",
+    "pos": "v.",
+    "meaning": "巩固；合并；统一",
+    "example": "The startup acquired two smaller rivals to consolidate its position in the market.",
+    "exampleCn": "这家初创公司收购了两家较小的竞争对手，以巩固其市场地位。"
+  },
+  {
+    "id": "d4-16",
+    "word": "coordinate",
+    "phonetic": "/kəʊˈɔːdɪneɪt/",
+    "pos": "v.",
+    "meaning": "协调；配合；使一致",
+    "example": "Emergency agencies must coordinate closely during regional disaster relief efforts.",
+    "exampleCn": "应急机构在区域救灾工作中必须密切协调。"
+  },
+  {
+    "id": "d4-17",
+    "word": "delegate",
+    "phonetic": "/ˈdelɪɡeɪt/",
+    "pos": "v./n.",
+    "meaning": "委派；授权；代表",
+    "example": "Effective leaders learn to delegate routine tasks so they can focus on strategy.",
+    "exampleCn": "高效的领导者学会下放日常任务，以便专注于战略规划。"
+  },
+  {
+    "id": "d4-18",
+    "word": "intervene",
+    "phonetic": "/ˌɪntəˈviːn/",
+    "pos": "v.",
+    "meaning": "干预；介入；调停",
+    "example": "The central bank may intervene in currency markets to prevent excessive volatility.",
+    "exampleCn": "央行可能会干预外汇市场以防止过度波动。"
+  },
+  {
+    "id": "d4-19",
+    "word": "mediate",
+    "phonetic": "/ˈmiːdieɪt/",
+    "pos": "v.",
+    "meaning": "调解；斡旋；促成",
+    "example": "An independent panel was brought in to mediate between management and staff.",
+    "exampleCn": "一个独立小组被引入，在管理层和员工之间进行调解。"
+  },
+  {
+    "id": "d4-20",
+    "word": "negotiate",
+    "phonetic": "/nɪˈɡəʊʃieɪt/",
+    "pos": "v.",
+    "meaning": "谈判；协商；顺利通过",
+    "example": "Both nations agreed to negotiate a bilateral framework for digital trade.",
+    "exampleCn": "两国同意就数字贸易双边框架进行谈判。"
+  },
+  {
+    "id": "d4-21",
+    "word": "compromise",
+    "phonetic": "/ˈkɒmprəmaɪz/",
+    "pos": "v./n.",
+    "meaning": "妥协；折中；危及",
+    "example": "Accelerating production must never compromise the quality of medical devices.",
+    "exampleCn": "加快生产绝不能以牺牲医疗器械的质量为代价。"
+  },
+  {
+    "id": "d4-22",
+    "word": "collaborate",
+    "phonetic": "/kəˈlæbəreɪt/",
+    "pos": "v.",
+    "meaning": "合作；协作",
+    "example": "Universities and tech firms often collaborate on fundamental AI safety research.",
+    "exampleCn": "大学和科技公司经常在基础人工智能安全研究方面展开合作。"
+  },
+  {
+    "id": "d4-23",
+    "word": "comply",
+    "phonetic": "/kəmˈplaɪ/",
+    "pos": "v.",
+    "meaning": "遵守；服从；依从",
+    "example": "All listed companies are required to comply with updated financial disclosure rules.",
+    "exampleCn": "所有上市公司都必须遵守更新后的财务披露规则。"
+  },
+  {
+    "id": "d4-24",
+    "word": "adhere",
+    "phonetic": "/ədˈhɪə(r)/",
+    "pos": "v.",
+    "meaning": "坚持；遵守；附着",
+    "example": "Clinical trials must adhere strictly to ethical guidelines for human subjects.",
+    "exampleCn": "临床试验必须严格遵守针对人类受试者的伦理准则。"
+  },
+  {
+    "id": "d4-25",
+    "word": "conform",
+    "phonetic": "/kənˈfɔːm/",
+    "pos": "v.",
+    "meaning": "符合；遵从；顺应",
+    "example": "Imported toys must conform to domestic safety standards before hitting shelves.",
+    "exampleCn": "进口玩具在上架前必须符合国内安全标准。"
+  },
+  {
+    "id": "d4-26",
+    "word": "violate",
+    "phonetic": "/ˈvaɪəleɪt/",
+    "pos": "v.",
+    "meaning": "违反；侵犯；亵渎",
+    "example": "Collecting biometric data without notice may violate regional privacy statutes.",
+    "exampleCn": "未经通知收集生物特征数据可能会违反地区隐私法规。"
+  },
+  {
+    "id": "d4-27",
+    "word": "deter",
+    "phonetic": "/dɪˈtɜː(r)/",
+    "pos": "v.",
+    "meaning": "威慑；阻止；使打消念头",
+    "example": "Heavier penalties alone cannot deter cybercrime without better technical defenses.",
+    "exampleCn": "如果没有更好的技术防御，仅靠更严厉的惩罚无法威慑网络犯罪。"
+  },
+  {
+    "id": "d4-28",
+    "word": "restrain",
+    "phonetic": "/rɪˈstreɪn/",
+    "pos": "v.",
+    "meaning": "抑制；克制；约束",
+    "example": "Policymakers sought ways to restrain speculative borrowing in the property market.",
+    "exampleCn": "政策制定者寻求抑制房地产市场投机性借贷的方法。"
+  },
+  {
+    "id": "d4-29",
+    "word": "prohibit",
+    "phonetic": "/prəˈhɪbɪt/",
+    "pos": "v.",
+    "meaning": "禁止；阻止",
+    "example": "New ordinances prohibit commercial trucks from entering the historic city center.",
+    "exampleCn": "新法令禁止商业卡车进入历史悠久的市中心。"
+  },
+  {
+    "id": "d4-30",
+    "word": "subsidize",
+    "phonetic": "/ˈsʌbsɪdaɪz/",
+    "pos": "v.",
+    "meaning": "补贴；资助",
+    "example": "Many governments subsidize public rail networks to keep ticket prices affordable.",
+    "exampleCn": "许多政府补贴公共铁路网络以保持票价亲民。"
+  },
+  {
+    "id": "d4-31",
+    "word": "incentivize",
+    "phonetic": "/ɪnˈsentɪvaɪz/",
+    "pos": "v.",
+    "meaning": "激励；刺激；鼓励",
+    "example": "Tax credits are designed to incentivize homeowners to install heat pumps.",
+    "exampleCn": "税收抵免旨在激励房主安装热泵。"
+  },
+  {
+    "id": "d4-32",
+    "word": "mobilize",
+    "phonetic": "/ˈməʊbəlaɪz/",
+    "pos": "v.",
+    "meaning": "动员；调动；鼓动",
+    "example": "Grassroots groups helped mobilize thousands of volunteers for coastal cleanups.",
+    "exampleCn": "草根组织帮助动员了数千名志愿者参与海岸清理。"
+  },
+  {
+    "id": "d4-33",
+    "word": "utilize",
+    "phonetic": "/ˈjuːtəlaɪz/",
+    "pos": "v.",
+    "meaning": "利用；使用；发挥…的作用",
+    "example": "Architects can utilize natural ventilation to cut building cooling costs.",
+    "exampleCn": "建筑师可以利用自然通风来降低建筑物的制冷成本。"
+  },
+  {
+    "id": "d4-34",
+    "word": "harness",
+    "phonetic": "/ˈhɑːnɪs/",
+    "pos": "v./n.",
+    "meaning": "利用；驾驭；控制",
+    "example": "Offshore wind farms harness strong ocean breezes to generate clean electricity.",
+    "exampleCn": "海上风电场利用强劲的海风来产生清洁电力。"
+  },
+  {
+    "id": "d4-35",
+    "word": "optimize",
+    "phonetic": "/ˈɒptɪmaɪz/",
+    "pos": "v.",
+    "meaning": "优化；使最有效",
+    "example": "Logistics firms use route-planning software to optimize fuel efficiency.",
+    "exampleCn": "物流公司使用路线规划软件来优化燃油效率。"
+  },
+  {
+    "id": "d4-36",
+    "word": "prioritize",
+    "phonetic": "/praɪˈɒrətaɪz/",
+    "pos": "v.",
+    "meaning": "优先考虑；按重要性排序",
+    "example": "Hospitals must prioritize urgent cases when emergency rooms face high demand.",
+    "exampleCn": "当急诊室面临高需求时，医院必须优先处理紧急病例。"
+  },
+  {
+    "id": "d4-37",
+    "word": "safeguard",
+    "phonetic": "/ˈseɪfɡɑːd/",
+    "pos": "v./n.",
+    "meaning": "保护；捍卫；保障措施",
+    "example": "Independent oversight is vital to safeguard civil liberties in the digital age.",
+    "exampleCn": "独立监督对于在数字时代捍卫公民自由至关重要。"
+  },
+  {
+    "id": "d4-38",
+    "word": "allege",
+    "phonetic": "/əˈledʒ/",
+    "pos": "v.",
+    "meaning": "指控；声称（未经证实）",
+    "example": "Whistleblowers allege that safety test results were altered prior to submission.",
+    "exampleCn": "举报人指控安全测试结果在提交前曾被篡改。"
+  },
+  {
+    "id": "d4-39",
+    "word": "reimburse",
+    "phonetic": "/ˌriːɪmˈbɜːs/",
+    "pos": "v.",
+    "meaning": "报销；偿还；补偿",
+    "example": "The employer will reimburse staff for approved travel and accommodation expenses.",
+    "exampleCn": "雇主将为员工报销经批准的差旅和住宿费用。"
+  },
+  {
+    "id": "d4-40",
+    "word": "compensate",
+    "phonetic": "/ˈkɒmpenseɪt/",
+    "pos": "v.",
+    "meaning": "补偿；赔偿；弥补",
+    "example": "No financial payout can fully compensate families for the loss of their homes.",
+    "exampleCn": "任何经济赔偿都无法完全弥补家庭失去家园的损失。"
+  },
+  {
+    "id": "d4-41",
+    "word": "preclude",
+    "phonetic": "/prɪˈkluːd/",
+    "pos": "v.",
+    "meaning": "阻止；排除；妨碍",
+    "example": "Tighter credit conditions may preclude small businesses from expanding rapidly.",
+    "exampleCn": "收紧的信贷条件可能会阻止小企业快速扩张。"
+  },
+  {
+    "id": "d4-42",
+    "word": "alleviation",
+    "phonetic": "/əˌliːviˈeɪʃn/",
+    "pos": "n.",
+    "meaning": "缓解；减轻；缓和",
+    "example": "Poverty alleviation requires sustained investment in rural education and healthcare.",
+    "exampleCn": "减贫需要对农村教育和医疗进行持续投资。"
+  },
+  {
+    "id": "d4-43",
+    "word": "initiative",
+    "phonetic": "/ɪˈnɪʃətɪv/",
+    "pos": "n.",
+    "meaning": "倡议；主动权；新方案",
+    "example": "The city launched a green-roof initiative to reduce urban heat island effects.",
+    "exampleCn": "该市发起了一项绿色屋顶倡议，以减少城市热岛效应。"
+  },
+  {
+    "id": "d4-44",
+    "word": "incentive",
+    "phonetic": "/ɪnˈsentɪv/",
+    "pos": "n.",
+    "meaning": "激励；动机；奖励",
+    "example": "Performance bonuses provide a strong incentive for sales teams to exceed targets.",
+    "exampleCn": "绩效奖金为销售团队超越目标提供了强大的激励。"
+  },
+  {
+    "id": "d4-45",
+    "word": "sanction",
+    "phonetic": "/ˈsæŋkʃn/",
+    "pos": "n./v.",
+    "meaning": "制裁；批准；处罚",
+    "example": "Financial sanctions were imposed on firms caught violating export control laws.",
+    "exampleCn": "对被发现违反出口管制法的公司实施了金融制裁。"
+  },
+  {
+    "id": "d4-46",
+    "word": "mandate",
+    "phonetic": "/ˈmændeɪt/",
+    "pos": "n./v.",
+    "meaning": "强制令；授权；强制要求",
+    "example": "The new legislation mandates calorie labeling on all chain restaurant menus.",
+    "exampleCn": "新立法强制要求所有连锁餐厅菜单上标注卡路里含量。"
+  },
+  {
+    "id": "d4-47",
+    "word": "protocol",
+    "phonetic": "/ˈprəʊtəkɒl/",
+    "pos": "n.",
+    "meaning": "协议；规程；礼仪",
+    "example": "Hospital staff followed strict hygiene protocols to prevent cross-infection.",
+    "exampleCn": "医院工作人员遵循严格的卫生规程以防止交叉感染。"
+  },
+  {
+    "id": "d4-48",
+    "word": "contingency",
+    "phonetic": "/kənˈtɪndʒənsi/",
+    "pos": "n.",
+    "meaning": "突发事件；应急计划；可能性",
+    "example": "Event organizers prepared a contingency plan in case of severe thunderstorms.",
+    "exampleCn": "活动组织者制定了应急预案以防强雷暴天气。"
+  },
+  {
+    "id": "d4-49",
+    "word": "precaution",
+    "phonetic": "/prɪˈkɔːʃn/",
+    "pos": "n.",
+    "meaning": "预防措施；防备；警惕",
+    "example": "Data backups are a basic precaution against ransomware attacks.",
+    "exampleCn": "数据备份是防范勒索软件攻击的基本预防措施。"
+  },
+  {
+    "id": "d4-50",
+    "word": "intervention",
+    "phonetic": "/ˌɪntəˈvenʃn/",
+    "pos": "n.",
+    "meaning": "干预；介入；调停",
+    "example": "Early behavioral intervention significantly improves outcomes for children with dyslexia.",
+    "exampleCn": "早期行为干预能显著改善患有阅读障碍儿童的预后。"
+  }
+]

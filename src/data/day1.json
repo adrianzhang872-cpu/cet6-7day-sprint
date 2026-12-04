@@ -1,0 +1,452 @@
+[
+  {
+    "id": "d1-01",
+    "word": "fluctuate",
+    "phonetic": "/ˈflʌktʃueɪt/",
+    "pos": "v.",
+    "meaning": "波动；起伏不定",
+    "example": "Global oil prices tend to fluctuate sharply in response to geopolitical tensions.",
+    "exampleCn": "全球油价往往会因地缘政治紧张局势而剧烈波动。"
+  },
+  {
+    "id": "d1-02",
+    "word": "deteriorate",
+    "phonetic": "/dɪˈtɪəriəreɪt/",
+    "pos": "v.",
+    "meaning": "恶化；退化；变坏",
+    "example": "Without timely maintenance, the infrastructure in rural areas will rapidly deteriorate.",
+    "exampleCn": "如果缺乏及时维护，农村地区的基础设施将会迅速恶化。"
+  },
+  {
+    "id": "d1-03",
+    "word": "escalate",
+    "phonetic": "/ˈeskəleɪt/",
+    "pos": "v.",
+    "meaning": "逐步升级；加剧；攀升",
+    "example": "Trade disputes could escalate into a full-scale tariff war if neither side compromises.",
+    "exampleCn": "如果双方都不妥协，贸易争端可能会升级为全面关税战。"
+  },
+  {
+    "id": "d1-04",
+    "word": "proliferate",
+    "phonetic": "/prəˈlɪfəreɪt/",
+    "pos": "v.",
+    "meaning": "激增；迅速繁殖；扩散",
+    "example": "Short-video platforms have proliferated over the past decade, reshaping media consumption.",
+    "exampleCn": "过去十年间短视频平台迅速普及，重塑了人们的媒体消费习惯。"
+  },
+  {
+    "id": "d1-05",
+    "word": "exacerbate",
+    "phonetic": "/ɪɡˈzæsəbeɪt/",
+    "pos": "v.",
+    "meaning": "使恶化；加剧；激怒",
+    "example": "Rising housing costs have exacerbated the wealth gap in major metropolitan areas.",
+    "exampleCn": "不断上涨的房价加剧了大都市地区的贫富差距。"
+  },
+  {
+    "id": "d1-06",
+    "word": "alleviate",
+    "phonetic": "/əˈliːvieɪt/",
+    "pos": "v.",
+    "meaning": "减轻；缓和；缓解",
+    "example": "Expanding public transit can significantly alleviate traffic congestion during rush hours.",
+    "exampleCn": "扩大公共交通网络能够显著缓解高峰时段的交通拥堵。"
+  },
+  {
+    "id": "d1-07",
+    "word": "mitigate",
+    "phonetic": "/ˈmɪtɪɡeɪt/",
+    "pos": "v.",
+    "meaning": "减轻；缓和；使温和",
+    "example": "Coastal wetlands play a vital role in mitigating the impact of severe storms.",
+    "exampleCn": "沿海湿地在减轻强风暴冲击方面发挥着至关重要的作用。"
+  },
+  {
+    "id": "d1-08",
+    "word": "precipitate",
+    "phonetic": "/prɪˈsɪpɪteɪt/",
+    "pos": "v.",
+    "meaning": "加速；促成；猛然引发",
+    "example": "The sudden collapse of the bank precipitated a widespread financial panic.",
+    "exampleCn": "该银行的突然倒闭引发了广泛的金融恐慌。"
+  },
+  {
+    "id": "d1-09",
+    "word": "culminate",
+    "phonetic": "/ˈkʌlmɪneɪt/",
+    "pos": "v.",
+    "meaning": "达到顶峰；以…告终",
+    "example": "Months of intense negotiations culminated in a landmark climate agreement.",
+    "exampleCn": "数月的激烈谈判最终达成了一项具有里程碑意义的气候协议。"
+  },
+  {
+    "id": "d1-10",
+    "word": "stagnate",
+    "phonetic": "/stæɡˈneɪt/",
+    "pos": "v.",
+    "meaning": "停滞；不景气；萧条",
+    "example": "Manufacturing output began to stagnate as overseas demand weakened.",
+    "exampleCn": "随着海外需求减弱，制造业产出开始停滞不前。"
+  },
+  {
+    "id": "d1-11",
+    "word": "rejuvenate",
+    "phonetic": "/rɪˈdʒuːvəneɪt/",
+    "pos": "v.",
+    "meaning": "使恢复活力；使年轻",
+    "example": "Local authorities launched a cultural project to rejuvenate the historic downtown district.",
+    "exampleCn": "地方政府启动了一项文化项目，以重振历史悠久的老城区。"
+  },
+  {
+    "id": "d1-12",
+    "word": "repercussion",
+    "phonetic": "/ˌriːpəˈkʌʃn/",
+    "pos": "n.",
+    "meaning": "反响；深远影响；后果",
+    "example": "Layoffs in the tech sector often have far-reaching repercussions for local service industries.",
+    "exampleCn": "科技行业的裁员往往会对当地服务业产生深远影响。"
+  },
+  {
+    "id": "d1-13",
+    "word": "ramification",
+    "phonetic": "/ˌræmɪfɪˈkeɪʃn/",
+    "pos": "n.",
+    "meaning": "衍生后果；复杂影响；分支",
+    "example": "Policymakers must consider the ethical ramifications of autonomous weapon systems.",
+    "exampleCn": "政策制定者必须考虑自主武器系统带来的伦理后果。"
+  },
+  {
+    "id": "d1-14",
+    "word": "catalyst",
+    "phonetic": "/ˈkætəlɪst/",
+    "pos": "n.",
+    "meaning": "催化剂；促成因素",
+    "example": "Remote work served as a catalyst for the rapid adoption of cloud collaboration tools.",
+    "exampleCn": "远程办公成为了云协作工具迅速普及的催化剂。"
+  },
+  {
+    "id": "d1-15",
+    "word": "impetus",
+    "phonetic": "/ˈɪmpɪtəs/",
+    "pos": "n.",
+    "meaning": "推动力；刺激；冲力",
+    "example": "Government subsidies gave fresh impetus to the domestic electric vehicle market.",
+    "exampleCn": "政府补贴为国内电动汽车市场注入了新的推动力。"
+  },
+  {
+    "id": "d1-16",
+    "word": "momentum",
+    "phonetic": "/məˈmentəm/",
+    "pos": "n.",
+    "meaning": "势头；动量；推进力",
+    "example": "The campaign against single-use plastics has gained considerable momentum worldwide.",
+    "exampleCn": "反对一次性塑料的运动在全球范围内获得了相当大的势头。"
+  },
+  {
+    "id": "d1-17",
+    "word": "trajectory",
+    "phonetic": "/trəˈdʒektəri/",
+    "pos": "n.",
+    "meaning": "轨迹；发展趋势；弹道",
+    "example": "Early childhood education profoundly shapes a student's long-term academic trajectory.",
+    "exampleCn": "学前教育深刻地影响着学生长期的学业发展轨迹。"
+  },
+  {
+    "id": "d1-18",
+    "word": "paradigm",
+    "phonetic": "/ˈpærədaɪm/",
+    "pos": "n.",
+    "meaning": "范式；典范；思维模式",
+    "example": "Generative AI has triggered a paradigm shift in how software engineers write code.",
+    "exampleCn": "生成式人工智能引发了软件工程师编写代码方式的范式转变。"
+  },
+  {
+    "id": "d1-19",
+    "word": "upheaval",
+    "phonetic": "/ʌpˈhiːvl/",
+    "pos": "n.",
+    "meaning": "剧变；动荡；大变动",
+    "example": "The industrial revolution brought unprecedented social and economic upheaval.",
+    "exampleCn": "工业革命带来了前所未有的社会和经济剧变。"
+  },
+  {
+    "id": "d1-20",
+    "word": "turbulence",
+    "phonetic": "/ˈtɜːbjələns/",
+    "pos": "n.",
+    "meaning": "动荡；混乱；湍流",
+    "example": "Despite economic turbulence, the renewable energy sector maintained steady growth.",
+    "exampleCn": "尽管经济动荡，可再生能源行业仍保持了稳定增长。"
+  },
+  {
+    "id": "d1-21",
+    "word": "erosion",
+    "phonetic": "/ɪˈrəʊʒn/",
+    "pos": "n.",
+    "meaning": "侵蚀；削弱；逐渐丧失",
+    "example": "Misinformation online has accelerated the erosion of public trust in traditional media.",
+    "exampleCn": "网络虚假信息加速了公众对传统媒体信任的削弱。"
+  },
+  {
+    "id": "d1-22",
+    "word": "attrition",
+    "phonetic": "/əˈtrɪʃn/",
+    "pos": "n.",
+    "meaning": "消耗；人员自然流失；磨损",
+    "example": "High employee attrition rates forced the company to overhaul its workplace culture.",
+    "exampleCn": "高员工流失率迫使该公司彻底改革其职场文化。"
+  },
+  {
+    "id": "d1-23",
+    "word": "disruption",
+    "phonetic": "/dɪsˈrʌpʃn/",
+    "pos": "n.",
+    "meaning": "中断；颠覆；扰乱",
+    "example": "Supply chain disruptions exposed the vulnerability of just-in-time manufacturing.",
+    "exampleCn": "供应链中断暴露了准时制生产模式的脆弱性。"
+  },
+  {
+    "id": "d1-24",
+    "word": "divergence",
+    "phonetic": "/daɪˈvɜːdʒəns/",
+    "pos": "n.",
+    "meaning": "分歧；差异；背离",
+    "example": "There is a growing divergence between urban and rural incomes in many regions.",
+    "exampleCn": "许多地区的城乡收入差距正在不断扩大。"
+  },
+  {
+    "id": "d1-25",
+    "word": "convergence",
+    "phonetic": "/kənˈvɜːdʒəns/",
+    "pos": "n.",
+    "meaning": "趋同；汇合；融合",
+    "example": "The convergence of biotechnology and computing is revolutionizing medical diagnostics.",
+    "exampleCn": "生物技术与计算技术的融合正在彻底改变医疗诊断。"
+  },
+  {
+    "id": "d1-26",
+    "word": "amplify",
+    "phonetic": "/ˈæmplɪfaɪ/",
+    "pos": "v.",
+    "meaning": "放大；增强；进一步阐述",
+    "example": "Social media algorithms often amplify extreme voices over moderate opinions.",
+    "exampleCn": "社交媒体算法往往会放大极端声音，而忽视温和观点。"
+  },
+  {
+    "id": "d1-27",
+    "word": "diminish",
+    "phonetic": "/dɪˈmɪnɪʃ/",
+    "pos": "v.",
+    "meaning": "减少；削弱；贬低",
+    "example": "Prolonged sleep deprivation can significantly diminish cognitive performance.",
+    "exampleCn": "长期睡眠不足会显著削弱认知表现。"
+  },
+  {
+    "id": "d1-28",
+    "word": "wither",
+    "phonetic": "/ˈwɪðə(r)/",
+    "pos": "v.",
+    "meaning": "枯萎；衰退；逐渐消失",
+    "example": "Traditional handicrafts may wither away unless younger generations learn the skills.",
+    "exampleCn": "除非年轻一代学习这些技艺，否则传统手工艺可能会逐渐消亡。"
+  },
+  {
+    "id": "d1-29",
+    "word": "flourish",
+    "phonetic": "/ˈflʌrɪʃ/",
+    "pos": "v.",
+    "meaning": "繁荣；兴旺；茁壮成长",
+    "example": "Independent bookstores continue to flourish by hosting community reading events.",
+    "exampleCn": "独立书店通过举办社区阅读活动继续保持繁荣。"
+  },
+  {
+    "id": "d1-30",
+    "word": "wane",
+    "phonetic": "/weɪn/",
+    "pos": "v.",
+    "meaning": "衰退；减弱；亏缺",
+    "example": "Public enthusiasm for the policy began to wane once the tax burden became clear.",
+    "exampleCn": "一旦税收负担变得明显，公众对该政策的热情便开始减退。"
+  },
+  {
+    "id": "d1-31",
+    "word": "surge",
+    "phonetic": "/sɜːdʒ/",
+    "pos": "v./n.",
+    "meaning": "激增；涌动；猛涨",
+    "example": "Demand for eldercare services is expected to surge over the coming decades.",
+    "exampleCn": "未来几十年对养老服务的需求预计将激增。"
+  },
+  {
+    "id": "d1-32",
+    "word": "plummet",
+    "phonetic": "/ˈplʌmɪt/",
+    "pos": "v.",
+    "meaning": "暴跌；骤降；垂直落下",
+    "example": "The company's stock price plummeted after it missed quarterly revenue forecasts.",
+    "exampleCn": "该公司未能达到季度营收预期后，股价暴跌。"
+  },
+  {
+    "id": "d1-33",
+    "word": "soar",
+    "phonetic": "/sɔː(r)/",
+    "pos": "v.",
+    "meaning": "飙升；高飞；急剧上升",
+    "example": "Tuition fees have soared faster than household incomes over the past twenty years.",
+    "exampleCn": "过去二十年里，学费的上涨速度超过了家庭收入的增长速度。"
+  },
+  {
+    "id": "d1-34",
+    "word": "recede",
+    "phonetic": "/rɪˈsiːd/",
+    "pos": "v.",
+    "meaning": "退去；减弱；逐渐远去",
+    "example": "As floodwaters began to recede, residents returned to assess the property damage.",
+    "exampleCn": "随着洪水开始退去，居民们返回家中评估财产损失。"
+  },
+  {
+    "id": "d1-35",
+    "word": "perpetuate",
+    "phonetic": "/pəˈpetʃueɪt/",
+    "pos": "v.",
+    "meaning": "使永久化；延续；使持续",
+    "example": "Biased training data can unintentionally perpetuate existing social stereotypes.",
+    "exampleCn": "有偏见的训练数据可能会无意中延续现有的社会刻板印象。"
+  },
+  {
+    "id": "d1-36",
+    "word": "eradicate",
+    "phonetic": "/ɪˈrædɪkeɪt/",
+    "pos": "v.",
+    "meaning": "根除；消灭；彻底消除",
+    "example": "International vaccination campaigns have nearly eradicated several deadly diseases.",
+    "exampleCn": "国际疫苗接种运动几乎根除了几种致命疾病。"
+  },
+  {
+    "id": "d1-37",
+    "word": "curtail",
+    "phonetic": "/kɜːˈteɪl/",
+    "pos": "v.",
+    "meaning": "削减；限制；缩短",
+    "example": "Budget deficits forced the university to curtail funding for non-essential research.",
+    "exampleCn": "预算赤字迫使该大学削减了对非必要研究的资助。"
+  },
+  {
+    "id": "d1-38",
+    "word": "stem",
+    "phonetic": "/stem/",
+    "pos": "v.",
+    "meaning": "遏制；阻止；源于",
+    "example": "Stricter regulations were introduced to stem the outflow of skilled professionals.",
+    "exampleCn": "出台了更严格的法规以遏制专业人才的外流。"
+  },
+  {
+    "id": "d1-39",
+    "word": "trigger",
+    "phonetic": "/ˈtrɪɡə(r)/",
+    "pos": "v./n.",
+    "meaning": "触发；引发；诱因",
+    "example": "A minor software glitch can trigger cascading failures across interconnected networks.",
+    "exampleCn": "一个小小的软件故障可能会在互联网络中引发连锁故障。"
+  },
+  {
+    "id": "d1-40",
+    "word": "induce",
+    "phonetic": "/ɪnˈdjuːs/",
+    "pos": "v.",
+    "meaning": "诱发；引起；劝说",
+    "example": "Chronic workplace stress can induce both physical fatigue and emotional burnout.",
+    "exampleCn": "长期的职场压力会诱发身体疲劳和情绪倦怠。"
+  },
+  {
+    "id": "d1-41",
+    "word": "foster",
+    "phonetic": "/ˈfɒstə(r)/",
+    "pos": "v.",
+    "meaning": "培养；促进；助长",
+    "example": "Open communication helps foster a culture of psychological safety within teams.",
+    "exampleCn": "坦诚的沟通有助于在团队中培养心理安全感文化。"
+  },
+  {
+    "id": "d1-42",
+    "word": "spur",
+    "phonetic": "/spɜː(r)/",
+    "pos": "v./n.",
+    "meaning": "刺激；激励；推动",
+    "example": "Fierce market competition has spurred companies to invest heavily in innovation.",
+    "exampleCn": "激烈的市场竞争刺激企业大力投资创新。"
+  },
+  {
+    "id": "d1-43",
+    "word": "impede",
+    "phonetic": "/ɪmˈpiːd/",
+    "pos": "v.",
+    "meaning": "阻碍；妨碍；迟滞",
+    "example": "Excessive bureaucracy can severely impede the progress of scientific collaboration.",
+    "exampleCn": "过度的官僚主义会严重阻碍科学合作的进展。"
+  },
+  {
+    "id": "d1-44",
+    "word": "hamper",
+    "phonetic": "/ˈhæmpə(r)/",
+    "pos": "v.",
+    "meaning": "妨碍；束缚；牵制",
+    "example": "Inadequate broadband coverage continues to hamper digital learning in remote villages.",
+    "exampleCn": "宽带覆盖不足继续妨碍偏远村庄的数字化学习。"
+  },
+  {
+    "id": "d1-45",
+    "word": "jeopardize",
+    "phonetic": "/ˈdʒepədaɪz/",
+    "pos": "v.",
+    "meaning": "危及；损害；使处于险境",
+    "example": "Cutting safety inspections to save costs would jeopardize workers' lives.",
+    "exampleCn": "为了节省成本而削减安全检查将会危及工人的生命。"
+  },
+  {
+    "id": "d1-46",
+    "word": "undermine",
+    "phonetic": "/ˌʌndəˈmaɪn/",
+    "pos": "v.",
+    "meaning": "逐渐削弱；破坏；暗中损害",
+    "example": "Inconsistent enforcement can undermine the credibility of environmental laws.",
+    "exampleCn": "执法不一致会削弱环保法律的公信力。"
+  },
+  {
+    "id": "d1-47",
+    "word": "culmination",
+    "phonetic": "/ˌkʌlmɪˈneɪʃn/",
+    "pos": "n.",
+    "meaning": "顶点；极点；最终成果",
+    "example": "The spacecraft launch marked the culmination of ten years of international engineering.",
+    "exampleCn": "航天器的发射标志着十年国际工程合作的巅峰成果。"
+  },
+  {
+    "id": "d1-48",
+    "word": "retrospect",
+    "phonetic": "/ˈretrəspekt/",
+    "pos": "n.",
+    "meaning": "回顾；追溯；回想",
+    "example": "In retrospect, ignoring early warnings about inflation was a costly policy mistake.",
+    "exampleCn": "事后看来，忽视关于通胀的早期预警是一个代价高昂的政策失误。"
+  },
+  {
+    "id": "d1-49",
+    "word": "aftermath",
+    "phonetic": "/ˈɑːftəmæθ/",
+    "pos": "n.",
+    "meaning": "余波；后果；灾后时期",
+    "example": "In the aftermath of the crisis, regulators tightened capital requirements for banks.",
+    "exampleCn": "危机过后，监管机构收紧了对银行的资本要求。"
+  },
+  {
+    "id": "d1-50",
+    "word": "precursor",
+    "phonetic": "/priːˈkɜːsə(r)/",
+    "pos": "n.",
+    "meaning": "先驱；前兆；前身",
+    "example": "Early telegraph networks were the direct precursor to modern global communications.",
+    "exampleCn": "早期的电报网络是现代全球通信的直接前身。"
+  }
+]

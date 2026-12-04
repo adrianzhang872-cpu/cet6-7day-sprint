@@ -1,0 +1,452 @@
+[
+  {
+    "id": "d7-01",
+    "word": "cognitive",
+    "phonetic": "/ˈkɒɡnətɪv/",
+    "pos": "adj.",
+    "meaning": "认知的；认识过程的",
+    "example": "Bilingualism has been linked to stronger cognitive flexibility in later adulthood.",
+    "exampleCn": "双语能力与成年后期更强的认知灵活性有关。"
+  },
+  {
+    "id": "d7-02",
+    "word": "empathy",
+    "phonetic": "/ˈempəθi/",
+    "pos": "n.",
+    "meaning": "共情；同理心；感同身受",
+    "example": "Reading literary fiction can strengthen empathy by exposing readers to diverse perspectives.",
+    "exampleCn": "阅读文学小说能够让读者接触多元视角，从而增强同理心。"
+  },
+  {
+    "id": "d7-03",
+    "word": "resilience",
+    "phonetic": "/rɪˈzɪliəns/",
+    "pos": "n.",
+    "meaning": "心理韧性；恢复力；弹性",
+    "example": "Supportive peer networks foster emotional resilience among university freshmen.",
+    "exampleCn": "支持性的同伴网络能够培养大学新生的心理韧性。"
+  },
+  {
+    "id": "d7-04",
+    "word": "burnout",
+    "phonetic": "/ˈbɜːnaʊt/",
+    "pos": "n.",
+    "meaning": "倦怠；精疲力竭",
+    "example": "Unclear boundaries between work and home often accelerate professional burnout.",
+    "exampleCn": "工作与家庭之间界限模糊往往会加速职业倦怠。"
+  },
+  {
+    "id": "d7-05",
+    "word": "anxiety",
+    "phonetic": "/æŋˈzaɪəti/",
+    "pos": "n.",
+    "meaning": "焦虑；忧虑；渴望",
+    "example": "Mindfulness exercises can help students manage pre-exam anxiety more effectively.",
+    "exampleCn": "正念练习可以帮助学生更有效地管理考前焦虑。"
+  },
+  {
+    "id": "d7-06",
+    "word": "subconscious",
+    "phonetic": "/ˌsʌbˈkɒnʃəs/",
+    "pos": "adj./n.",
+    "meaning": "潜意识的；下意识的",
+    "example": "Subconscious habits often dictate daily consumer choices more than rational analysis.",
+    "exampleCn": "潜意识习惯往往比理性分析更能决定日常消费选择。"
+  },
+  {
+    "id": "d7-07",
+    "word": "perception",
+    "phonetic": "/pəˈsepʃn/",
+    "pos": "n.",
+    "meaning": "感知；看法；洞察力",
+    "example": "Lighting and background music subtly shape shoppers' perception of product quality.",
+    "exampleCn": "灯光和背景音乐会微妙地影响顾客对产品质量的感知。"
+  },
+  {
+    "id": "d7-08",
+    "word": "stimulus",
+    "phonetic": "/ˈstɪmjələs/",
+    "pos": "n.",
+    "meaning": "刺激物；激励；促进因素",
+    "example": "The brain filters out repetitive background stimuli to focus on novel information.",
+    "exampleCn": "大脑会过滤掉重复的背景刺激，以专注于新信息。"
+  },
+  {
+    "id": "d7-09",
+    "word": "procrastination",
+    "phonetic": "/prəˌkræstɪˈneɪʃn/",
+    "pos": "n.",
+    "meaning": "拖延；拖延症",
+    "example": "Breaking large assignments into small milestones is an effective cure for procrastination.",
+    "exampleCn": "将大型任务拆分为小里程碑是克服拖延症的有效方法。"
+  },
+  {
+    "id": "d7-10",
+    "word": "self-esteem",
+    "phonetic": "/ˌself ɪˈstiːm/",
+    "pos": "n.",
+    "meaning": "自尊；自尊心",
+    "example": "Constant social comparison on photo-sharing apps can undermine adolescent self-esteem.",
+    "exampleCn": "在照片分享应用上不断的社会比较会损害青少年的自尊心。"
+  },
+  {
+    "id": "d7-11",
+    "word": "longevity",
+    "phonetic": "/lɒnˈdʒevəti/",
+    "pos": "n.",
+    "meaning": "长寿；寿命；持久性",
+    "example": "Regular brisk walking and strong social ties are closely associated with longevity.",
+    "exampleCn": "定期快走和紧密的社会联系与长寿密切相关。"
+  },
+  {
+    "id": "d7-12",
+    "word": "nutrition",
+    "phonetic": "/njuːˈtrɪʃn/",
+    "pos": "n.",
+    "meaning": "营养；营养学",
+    "example": "School lunch reforms prioritize balanced nutrition over ultra-processed convenience foods.",
+    "exampleCn": "学校午餐改革优先考虑均衡营养，而非超加工方便食品。"
+  },
+  {
+    "id": "d7-13",
+    "word": "obesity",
+    "phonetic": "/əʊˈbiːsəti/",
+    "pos": "n.",
+    "meaning": "肥胖症；过度肥胖",
+    "example": "Public health campaigns link sugary beverage consumption to rising childhood obesity.",
+    "exampleCn": "公共卫生宣传将含糖饮料消费与儿童肥胖率上升联系起来。"
+  },
+  {
+    "id": "d7-14",
+    "word": "sedentary",
+    "phonetic": "/ˈsedntri/",
+    "pos": "adj.",
+    "meaning": "久坐的；缺乏运动的",
+    "example": "Standing desks and short stretch breaks counteract the risks of a sedentary workday.",
+    "exampleCn": "站立式办公桌和短暂的伸展休息可以抵消久坐工作日的健康风险。"
+  },
+  {
+    "id": "d7-15",
+    "word": "immunity",
+    "phonetic": "/ɪˈmjuːnəti/",
+    "pos": "n.",
+    "meaning": "免疫力；豁免权",
+    "example": "Adequate sleep and balanced micronutrients are vital for maintaining strong immunity.",
+    "exampleCn": "充足的睡眠和均衡的微量营养素对于维持强大的免疫力至关重要。"
+  },
+  {
+    "id": "d7-16",
+    "word": "epidemic",
+    "phonetic": "/ˌepɪˈdemɪk/",
+    "pos": "n./adj.",
+    "meaning": "流行病；泛滥；盛行的",
+    "example": "Health officials warned of a growing epidemic of loneliness among urban seniors.",
+    "exampleCn": "卫生官员警告城市老年人中正蔓延着日益严重的孤独症流行。"
+  },
+  {
+    "id": "d7-17",
+    "word": "therapy",
+    "phonetic": "/ˈθerəpi/",
+    "pos": "n.",
+    "meaning": "治疗；疗法；心理治疗",
+    "example": "Cognitive behavioral therapy is widely recommended for treating chronic insomnia.",
+    "exampleCn": "认知行为疗法被广泛推荐用于治疗慢性失眠。"
+  },
+  {
+    "id": "d7-18",
+    "word": "symptom",
+    "phonetic": "/ˈsɪmptəm/",
+    "pos": "n.",
+    "meaning": "症状；征兆；表现",
+    "example": "Persistent fatigue can be a symptom of underlying iron deficiency.",
+    "exampleCn": "持续疲劳可能是潜在缺铁的一个症状。"
+  },
+  {
+    "id": "d7-19",
+    "word": "curriculum",
+    "phonetic": "/kəˈrɪkjələm/",
+    "pos": "n.",
+    "meaning": "课程；全部课程",
+    "example": "Many high schools are adding financial literacy to their core mathematics curriculum.",
+    "exampleCn": "许多高中正在将金融素养纳入其核心数学课程。"
+  },
+  {
+    "id": "d7-20",
+    "word": "pedagogy",
+    "phonetic": "/ˈpedəɡɒdʒi/",
+    "pos": "n.",
+    "meaning": "教学法；教育学",
+    "example": "Active-learning pedagogy encourages students to solve problems collaboratively in class.",
+    "exampleCn": "主动学习教学法鼓励学生在课堂上协作解决问题。"
+  },
+  {
+    "id": "d7-21",
+    "word": "literacy",
+    "phonetic": "/ˈlɪtərəsi/",
+    "pos": "n.",
+    "meaning": "读写能力；素养（如数字素养）",
+    "example": "Media literacy helps teenagers distinguish verified journalism from clickbait.",
+    "exampleCn": "媒体素养帮助青少年区分经过核实的新闻报道与标题党。"
+  },
+  {
+    "id": "d7-22",
+    "word": "aptitude",
+    "phonetic": "/ˈæptɪtjuːd/",
+    "pos": "n.",
+    "meaning": "天赋；潜能；倾向",
+    "example": "Early musical training often reveals an aptitude for spatial and mathematical reasoning.",
+    "exampleCn": "早期音乐训练常常能展现出空间和数学推理方面的天赋。"
+  },
+  {
+    "id": "d7-23",
+    "word": "vocational",
+    "phonetic": "/vəʊˈkeɪʃənl/",
+    "pos": "adj.",
+    "meaning": "职业的；职业教育的",
+    "example": "Vocational colleges equip students with specialized skills in robotics and healthcare.",
+    "exampleCn": "职业学院为学生配备机器人和医疗保健方面的专业技能。"
+  },
+  {
+    "id": "d7-24",
+    "word": "scholarship",
+    "phonetic": "/ˈskɒləʃɪp/",
+    "pos": "n.",
+    "meaning": "奖学金；学术研究；学识",
+    "example": "Merit-based scholarships enable talented students from low-income families to attend college.",
+    "exampleCn": "优秀奖学金使来自低收入家庭的才华横溢的学生能够上大学。"
+  },
+  {
+    "id": "d7-25",
+    "word": "enroll",
+    "phonetic": "/ɪnˈrəʊl/",
+    "pos": "v.",
+    "meaning": "注册；入学；招收",
+    "example": "Record numbers of adult learners chose to enroll in evening coding bootcamps.",
+    "exampleCn": "创纪录数量的成年学习者选择报名参加晚间编程训练营。"
+  },
+  {
+    "id": "d7-26",
+    "word": "mentor",
+    "phonetic": "/ˈmentɔː(r)/",
+    "pos": "n./v.",
+    "meaning": "导师；指导者；悉心指导",
+    "example": "Having a supportive faculty mentor significantly improves doctoral completion rates.",
+    "exampleCn": "拥有一位给予支持的学院导师能显著提高博士毕业率。"
+  },
+  {
+    "id": "d7-27",
+    "word": "cultivate",
+    "phonetic": "/ˈkʌltɪveɪt/",
+    "pos": "v.",
+    "meaning": "培养；陶冶；耕作",
+    "example": "Universities should cultivate independent inquiry rather than rote memorization.",
+    "exampleCn": "大学应当培养独立探究精神，而非死记硬背。"
+  },
+  {
+    "id": "d7-28",
+    "word": "disseminate",
+    "phonetic": "/dɪˈsemɪneɪt/",
+    "pos": "v.",
+    "meaning": "传播；散布（知识、信息等）",
+    "example": "Open-access journals help researchers disseminate findings rapidly across borders.",
+    "exampleCn": "开放获取期刊帮助研究人员跨国界迅速传播研究成果。"
+  },
+  {
+    "id": "d7-29",
+    "word": "retain",
+    "phonetic": "/rɪˈteɪn/",
+    "pos": "v.",
+    "meaning": "保留；保持；记住",
+    "example": "Spaced repetition helps learners retain newly acquired vocabulary over the long term.",
+    "exampleCn": "间隔重复帮助学习者长期记住新掌握的词汇。"
+  },
+  {
+    "id": "d7-30",
+    "word": "acquire",
+    "phonetic": "/əˈkwaɪə(r)/",
+    "pos": "v.",
+    "meaning": "获得；习得；收购",
+    "example": "Children acquire second languages effortlessly when immersed in natural conversation.",
+    "exampleCn": "沉浸在自然对话中时，儿童能够毫不费力地习得第二语言。"
+  },
+  {
+    "id": "d7-31",
+    "word": "in light of",
+    "phonetic": "/ɪn laɪt əv/",
+    "pos": "phr.",
+    "meaning": "鉴于；考虑到；根据",
+    "example": "In light of recent findings, the committee revised its daily sleep recommendations.",
+    "exampleCn": "鉴于最近的研究发现，委员会修订了每日睡眠建议。"
+  },
+  {
+    "id": "d7-32",
+    "word": "at the expense of",
+    "phonetic": "/æt ði ɪkˈspens əv/",
+    "pos": "phr.",
+    "meaning": "以…为代价；牺牲…",
+    "example": "Short-term quarterly profits should never come at the expense of worker safety.",
+    "exampleCn": "短期季度利润绝不应以牺牲工人安全为代价。"
+  },
+  {
+    "id": "d7-33",
+    "word": "by virtue of",
+    "phonetic": "/baɪ ˈvɜːtʃuː əv/",
+    "pos": "phr.",
+    "meaning": "凭借；由于；依靠",
+    "example": "She qualified for the fellowship by virtue of her groundbreaking clinical research.",
+    "exampleCn": "她凭借开创性的临床研究获得了该项研究奖金。"
+  },
+  {
+    "id": "d7-34",
+    "word": "in terms of",
+    "phonetic": "/ɪn tɜːmz əv/",
+    "pos": "phr.",
+    "meaning": "就…而言；在…方面",
+    "example": "In terms of cost-effectiveness, preventive checkups outperform emergency treatments.",
+    "exampleCn": "就成本效益而言，预防性体检优于急诊治疗。"
+  },
+  {
+    "id": "d7-35",
+    "word": "on the grounds of",
+    "phonetic": "/ɒn ðə ɡraʊndz əv/",
+    "pos": "phr.",
+    "meaning": "以…为理由；基于…",
+    "example": "The application was rejected on the grounds of insufficient supporting documentation.",
+    "exampleCn": "该申请因证明文件不足而被拒绝。"
+  },
+  {
+    "id": "d7-36",
+    "word": "with respect to",
+    "phonetic": "/wɪð rɪˈspekt tuː/",
+    "pos": "phr.",
+    "meaning": "关于；至于；在…方面",
+    "example": "With respect to dietary fiber, whole grains offer far greater benefits than refined flour.",
+    "exampleCn": "就膳食纤维而言，全谷物比精制面粉提供大得多的益处。"
+  },
+  {
+    "id": "d7-37",
+    "word": "prior to",
+    "phonetic": "/ˈpraɪə(r) tuː/",
+    "pos": "phr.",
+    "meaning": "在…之前",
+    "example": "Participants completed a baseline memory assessment prior to starting the training.",
+    "exampleCn": "参与者在开始训练之前完成了一项基线记忆评估。"
+  },
+  {
+    "id": "d7-38",
+    "word": "subsequent to",
+    "phonetic": "/ˈsʌbsɪkwənt tuː/",
+    "pos": "phr.",
+    "meaning": "在…之后；继…之后",
+    "example": "Subsequent to the policy change, university enrollment among rural students rose steadily.",
+    "exampleCn": "政策改变之后，农村学生的大学入学率稳步上升。"
+  },
+  {
+    "id": "d7-39",
+    "word": "irrespective of",
+    "phonetic": "/ˌɪrɪˈspektɪv əv/",
+    "pos": "phr.",
+    "meaning": "不管；不顾；无论",
+    "example": "Public parks should remain welcoming to all citizens irrespective of age or income.",
+    "exampleCn": "无论年龄或收入如何，公共公园都应向所有公民敞开大门。"
+  },
+  {
+    "id": "d7-40",
+    "word": "contrary to",
+    "phonetic": "/ˈkɒntrəri tuː/",
+    "pos": "phr.",
+    "meaning": "与…相反；违背",
+    "example": "Contrary to popular myth, older adults can learn new digital skills quite effectively.",
+    "exampleCn": "与流行误区相反，老年人完全能够非常有效地学习新数字技能。"
+  },
+  {
+    "id": "d7-41",
+    "word": "analogous to",
+    "phonetic": "/əˈnæləɡəs tuː/",
+    "pos": "phr.",
+    "meaning": "与…相似；类似于",
+    "example": "Sleep is analogous to routine system maintenance that clears cellular waste.",
+    "exampleCn": "睡眠类似于定期的系统维护，能够清除细胞废物。"
+  },
+  {
+    "id": "d7-42",
+    "word": "conducive to",
+    "phonetic": "/kənˈdjuːsɪv tuː/",
+    "pos": "phr.",
+    "meaning": "有助于…；有益于…",
+    "example": "Quiet, naturally lit classrooms are far more conducive to sustained concentration.",
+    "exampleCn": "安静且自然采光的教室更有利于保持持久的注意力。"
+  },
+  {
+    "id": "d7-43",
+    "word": "attributable to",
+    "phonetic": "/əˈtrɪbjətəbl tuː/",
+    "pos": "phr.",
+    "meaning": "可归因于…；由…引起",
+    "example": "Much of the drop in respiratory illness is attributable to cleaner urban air.",
+    "exampleCn": "呼吸道疾病发病率的下降很大程度上归因于城市空气的改善。"
+  },
+  {
+    "id": "d7-44",
+    "word": "susceptible to",
+    "phonetic": "/səˈseptəbl tuː/",
+    "pos": "phr.",
+    "meaning": "易受…影响的；易患…的",
+    "example": "Sleep-deprived adolescents are more susceptible to emotional mood swings.",
+    "exampleCn": "睡眠不足的青少年更容易出现情绪波动。"
+  },
+  {
+    "id": "d7-45",
+    "word": "in accordance with",
+    "phonetic": "/ɪn əˈkɔːdns wɪð/",
+    "pos": "phr.",
+    "meaning": "依照；符合；与…一致",
+    "example": "Student records are stored securely in accordance with national privacy regulations.",
+    "exampleCn": "学生档案依照国家隐私法规安全存储。"
+  },
+  {
+    "id": "d7-46",
+    "word": "by no means",
+    "phonetic": "/baɪ nəʊ miːnz/",
+    "pos": "phr.",
+    "meaning": "绝不；一点也不",
+    "example": "Online degrees are by no means inferior when backed by rigorous academic standards.",
+    "exampleCn": "只要有严格的学术标准作支撑，在线学位绝不逊色。"
+  },
+  {
+    "id": "d7-47",
+    "word": "to a large extent",
+    "phonetic": "/tuː ə lɑːdʒ ɪkˈstent/",
+    "pos": "phr.",
+    "meaning": "在很大程度上",
+    "example": "Career satisfaction depends to a large extent on supportive colleagues and fair pay.",
+    "exampleCn": "职业满意度在很大程度上取决于支持性的同事和公平的薪酬。"
+  },
+  {
+    "id": "d7-48",
+    "word": "stem from",
+    "phonetic": "/stem frɒm/",
+    "pos": "phr.",
+    "meaning": "源于；起源于；由…造成",
+    "example": "Many adult sleep disorders stem from irregular schedules and late-night screen exposure.",
+    "exampleCn": "许多成年人的睡眠障碍源于作息不规律和深夜看屏幕。"
+  },
+  {
+    "id": "d7-49",
+    "word": "give rise to",
+    "phonetic": "/ɡɪv raɪz tuː/",
+    "pos": "phr.",
+    "meaning": "引起；导致；使发生",
+    "example": "Unequal access to tutoring can give rise to persistent achievement gaps.",
+    "exampleCn": "辅导资源获取不均会导致持续的学业成绩差距。"
+  },
+  {
+    "id": "d7-50",
+    "word": "account for",
+    "phonetic": "/əˈkaʊnt fɔː(r)/",
+    "pos": "phr.",
+    "meaning": "解释；占（比例）；对…负责",
+    "example": "Mental health support programs account for a growing share of campus wellness budgets.",
+    "exampleCn": "心理健康支持项目在校园健康预算中所占的份额越来越大。"
+  }
+]

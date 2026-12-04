@@ -1,0 +1,452 @@
+[
+  {
+    "id": "d2-01",
+    "word": "skeptical",
+    "phonetic": "/ˈskeptɪkl/",
+    "pos": "adj.",
+    "meaning": "怀疑的；持怀疑态度的",
+    "example": "Economists remain skeptical about whether tax cuts alone can revive consumer spending.",
+    "exampleCn": "经济学家对仅靠减税能否重振消费支出仍持怀疑态度。"
+  },
+  {
+    "id": "d2-02",
+    "word": "ambivalent",
+    "phonetic": "/æmˈbɪvələnt/",
+    "pos": "adj.",
+    "meaning": "矛盾的；既爱又恨的；犹豫不决的",
+    "example": "Many consumers feel ambivalent about personalized ads that feel both helpful and intrusive.",
+    "exampleCn": "许多消费者对个性化广告感到矛盾，既觉得有用又觉得侵犯隐私。"
+  },
+  {
+    "id": "d2-03",
+    "word": "cynical",
+    "phonetic": "/ˈsɪnɪkl/",
+    "pos": "adj.",
+    "meaning": "愤世嫉俗的；怀疑他人动机的",
+    "example": "Voters have grown increasingly cynical about promises made during election campaigns.",
+    "exampleCn": "选民对竞选期间作出的承诺越来越持怀疑和讽刺态度。"
+  },
+  {
+    "id": "d2-04",
+    "word": "pragmatic",
+    "phonetic": "/præɡˈmætɪk/",
+    "pos": "adj.",
+    "meaning": "务实的；实用主义的",
+    "example": "She took a pragmatic approach to the budget shortfall by prioritizing core services.",
+    "exampleCn": "她采取务实的态度应对预算短缺，优先保障核心服务。"
+  },
+  {
+    "id": "d2-05",
+    "word": "indifferent",
+    "phonetic": "/ɪnˈdɪfrənt/",
+    "pos": "adj.",
+    "meaning": "漠不关心的；冷淡的；一般的",
+    "example": "A democratic society cannot afford to have citizens who are indifferent to civic duties.",
+    "exampleCn": "民主社会不能容忍公民对公民义务漠不关心。"
+  },
+  {
+    "id": "d2-06",
+    "word": "complacent",
+    "phonetic": "/kəmˈpleɪsnt/",
+    "pos": "adj.",
+    "meaning": "自满的；得意的；麻痹大意的",
+    "example": "Market leaders risk losing their edge if they become complacent about innovation.",
+    "exampleCn": "如果市场领导者在创新上变得自满，就有失去优势的风险。"
+  },
+  {
+    "id": "d2-07",
+    "word": "adamant",
+    "phonetic": "/ˈædəmənt/",
+    "pos": "adj.",
+    "meaning": "坚决的；固执己见的；毫不动摇的",
+    "example": "The board remained adamant that the merger would proceed despite union protests.",
+    "exampleCn": "尽管工会抗议，董事会仍坚决表示合并将继续推进。"
+  },
+  {
+    "id": "d2-08",
+    "word": "tentative",
+    "phonetic": "/ˈtentətɪv/",
+    "pos": "adj.",
+    "meaning": "试探性的；暂定的；犹豫的",
+    "example": "The researchers reached a tentative conclusion pending further clinical trials.",
+    "exampleCn": "在等待进一步临床试验的同时，研究人员得出了初步结论。"
+  },
+  {
+    "id": "d2-09",
+    "word": "unanimous",
+    "phonetic": "/juːˈnænɪməs/",
+    "pos": "adj.",
+    "meaning": "全体一致的；无异议的",
+    "example": "The committee reached a unanimous decision to tighten data privacy standards.",
+    "exampleCn": "委员会一致决定收紧数据隐私标准。"
+  },
+  {
+    "id": "d2-10",
+    "word": "controversial",
+    "phonetic": "/ˌkɒntrəˈvɜːʃl/",
+    "pos": "adj.",
+    "meaning": "有争议的；引起争论的",
+    "example": "Congestion pricing remains a controversial policy among suburban commuters.",
+    "exampleCn": "拥堵收费在郊区通勤者中仍然是一项颇具争议的政策。"
+  },
+  {
+    "id": "d2-11",
+    "word": "plausible",
+    "phonetic": "/ˈplɔːzəbl/",
+    "pos": "adj.",
+    "meaning": "貌似合理的；可信的",
+    "example": "The analyst offered a plausible explanation for the sudden drop in retail sales.",
+    "exampleCn": "分析师对零售额的突然下降给出了一个看似合理的解释。"
+  },
+  {
+    "id": "d2-12",
+    "word": "coherent",
+    "phonetic": "/kəʊˈhɪərənt/",
+    "pos": "adj.",
+    "meaning": "连贯的；条理清晰的；一致的",
+    "example": "A persuasive essay requires a coherent argument backed by credible evidence.",
+    "exampleCn": "一篇有说服力的文章需要有可靠证据支撑的连贯论点。"
+  },
+  {
+    "id": "d2-13",
+    "word": "paradoxical",
+    "phonetic": "/ˌpærəˈdɒksɪkl/",
+    "pos": "adj.",
+    "meaning": "自相矛盾的；似非而是的",
+    "example": "It seems paradoxical that greater connectivity can sometimes intensify loneliness.",
+    "exampleCn": "更紧密的互联有时反而会加剧孤独感，这似乎自相矛盾。"
+  },
+  {
+    "id": "d2-14",
+    "word": "arbitrary",
+    "phonetic": "/ˈɑːbɪtrəri/",
+    "pos": "adj.",
+    "meaning": "任意的；武断的；专横的",
+    "example": "Critics argued that the age limit was arbitrary and lacked scientific justification.",
+    "exampleCn": "批评者认为该年龄限制过于武断，缺乏科学依据。"
+  },
+  {
+    "id": "d2-15",
+    "word": "biased",
+    "phonetic": "/ˈbaɪəst/",
+    "pos": "adj.",
+    "meaning": "有偏见的；偏袒的",
+    "example": "Readers should cross-check sources to avoid relying on biased news coverage.",
+    "exampleCn": "读者应交叉核对信息来源，避免依赖带有偏见的新闻报道。"
+  },
+  {
+    "id": "d2-16",
+    "word": "impartial",
+    "phonetic": "/ɪmˈpɑːʃl/",
+    "pos": "adj.",
+    "meaning": "公正的；不偏不倚的",
+    "example": "An impartial mediator was appointed to resolve the labor dispute.",
+    "exampleCn": "一位公正的调解员被任命来解决这起劳资纠纷。"
+  },
+  {
+    "id": "d2-17",
+    "word": "advocate",
+    "phonetic": "/ˈædvəkeɪt/",
+    "pos": "v./n.",
+    "meaning": "提倡；拥护；倡导者",
+    "example": "Urban planners increasingly advocate mixed-use neighborhoods over sprawling suburbs.",
+    "exampleCn": "城市规划师越来越提倡混合用途社区，而非无序扩张的郊区。"
+  },
+  {
+    "id": "d2-18",
+    "word": "endorse",
+    "phonetic": "/ɪnˈdɔːs/",
+    "pos": "v.",
+    "meaning": "赞同；支持；背书",
+    "example": "Several medical associations have endorsed the updated nutritional guidelines.",
+    "exampleCn": "多家医学协会已表示支持更新后的营养指南。"
+  },
+  {
+    "id": "d2-19",
+    "word": "refute",
+    "phonetic": "/rɪˈfjuːt/",
+    "pos": "v.",
+    "meaning": "反驳；驳斥；证明…有误",
+    "example": "New fossil discoveries have refuted earlier assumptions about human migration.",
+    "exampleCn": "新的化石发现反驳了早期关于人类迁徙的假设。"
+  },
+  {
+    "id": "d2-20",
+    "word": "reconcile",
+    "phonetic": "/ˈrekənsaɪl/",
+    "pos": "v.",
+    "meaning": "调和；使一致；和解",
+    "example": "Governments struggle to reconcile rapid industrial growth with carbon neutrality goals.",
+    "exampleCn": "各国政府难以在快速工业增长与碳中和目标之间取得平衡。"
+  },
+  {
+    "id": "d2-21",
+    "word": "justify",
+    "phonetic": "/ˈdʒʌstɪfaɪ/",
+    "pos": "v.",
+    "meaning": "证明…正当；为…辩护",
+    "example": "Long-term energy savings easily justify the higher upfront cost of solar panels.",
+    "exampleCn": "长期的能源节约很容易证明太阳能电池板较高的前期成本是合理的。"
+  },
+  {
+    "id": "d2-22",
+    "word": "contend",
+    "phonetic": "/kənˈtend/",
+    "pos": "v.",
+    "meaning": "主张；声称；竞争",
+    "example": "Some historians contend that climate shifts played a decisive role in ancient empires.",
+    "exampleCn": "一些历史学家主张气候变化在古代帝国的兴衰中起了决定性作用。"
+  },
+  {
+    "id": "d2-23",
+    "word": "assert",
+    "phonetic": "/əˈsɜːt/",
+    "pos": "v.",
+    "meaning": "断言；坚称；维护（权利）",
+    "example": "The report asserts that early intervention reduces juvenile delinquency rates.",
+    "exampleCn": "该报告断言早期干预能够降低青少年犯罪率。"
+  },
+  {
+    "id": "d2-24",
+    "word": "speculate",
+    "phonetic": "/ˈspekjuleɪt/",
+    "pos": "v.",
+    "meaning": "推测；猜测；投机",
+    "example": "Analysts speculate that the central bank will pause interest rate hikes next quarter.",
+    "exampleCn": "分析师推测央行将在下个季度暂停加息。"
+  },
+  {
+    "id": "d2-25",
+    "word": "deduce",
+    "phonetic": "/dɪˈdjuːs/",
+    "pos": "v.",
+    "meaning": "推断；演绎；推论",
+    "example": "From the wear on the tools, archaeologists deduced how ancient craftsmen worked.",
+    "exampleCn": "从工具的磨损痕迹中，考古学家推断出了古代工匠的劳作方式。"
+  },
+  {
+    "id": "d2-26",
+    "word": "infer",
+    "phonetic": "/ɪnˈfɜː(r)/",
+    "pos": "v.",
+    "meaning": "推断；推知；暗指",
+    "example": "Readers can infer the author's critical stance from the ironic tone of the passage.",
+    "exampleCn": "读者可以从文章讽刺的语气中推断出作者的批判立场。"
+  },
+  {
+    "id": "d2-27",
+    "word": "imply",
+    "phonetic": "/ɪmˈplaɪ/",
+    "pos": "v.",
+    "meaning": "暗示；意味；隐含",
+    "example": "High turnover does not necessarily imply poor management, though it is a warning sign.",
+    "exampleCn": "高员工流动率未必意味着管理不善，但它确实是一个警示信号。"
+  },
+  {
+    "id": "d2-28",
+    "word": "corroborate",
+    "phonetic": "/kəˈrɒbəreɪt/",
+    "pos": "v.",
+    "meaning": "证实；确证；支持（说法）",
+    "example": "Satellite imagery corroborated eyewitness reports of severe deforestation.",
+    "exampleCn": "卫星图像证实了目击者关于严重毁林的报告。"
+  },
+  {
+    "id": "d2-29",
+    "word": "substantiate",
+    "phonetic": "/səbˈstænʃieɪt/",
+    "pos": "v.",
+    "meaning": "证实；用事实证明",
+    "example": "The pharmaceutical firm failed to substantiate its claims with peer-reviewed data.",
+    "exampleCn": "这家制药公司未能用同行评审的数据来证实其宣称的效果。"
+  },
+  {
+    "id": "d2-30",
+    "word": "contradict",
+    "phonetic": "/ˌkɒntrəˈdɪkt/",
+    "pos": "v.",
+    "meaning": "反驳；与…矛盾；抵触",
+    "example": "Recent survey findings contradict the popular belief that young adults avoid reading.",
+    "exampleCn": "最近的调查结果与年轻人不爱阅读的普遍看法相矛盾。"
+  },
+  {
+    "id": "d2-31",
+    "word": "concede",
+    "phonetic": "/kənˈsiːd/",
+    "pos": "v.",
+    "meaning": "承认（不情愿地）；让步",
+    "example": "Even staunch supporters concede that the reform faces steep implementation hurdles.",
+    "exampleCn": "即使是坚定的支持者也承认这项改革在实施上面临巨大障碍。"
+  },
+  {
+    "id": "d2-32",
+    "word": "dismiss",
+    "phonetic": "/dɪsˈmɪs/",
+    "pos": "v.",
+    "meaning": "不予理会；否定；解雇",
+    "example": "It would be unwise to dismiss consumer complaints as mere isolated incidents.",
+    "exampleCn": "将消费者投诉轻率地视为孤立事件是不明智的。"
+  },
+  {
+    "id": "d2-33",
+    "word": "dispute",
+    "phonetic": "/dɪˈspjuːt/",
+    "pos": "v./n.",
+    "meaning": "质疑；争论；纠纷",
+    "example": "Few scientists dispute the link between greenhouse gas emissions and global warming.",
+    "exampleCn": "很少有科学家质疑温室气体排放与全球变暖之间的联系。"
+  },
+  {
+    "id": "d2-34",
+    "word": "scrutinize",
+    "phonetic": "/ˈskruːtənaɪz/",
+    "pos": "v.",
+    "meaning": "仔细审查；细看；审视",
+    "example": "Regulators will scrutinize the proposed acquisition for potential antitrust violations.",
+    "exampleCn": "监管机构将仔细审查这项拟议收购是否存在反垄断违规行为。"
+  },
+  {
+    "id": "d2-35",
+    "word": "premise",
+    "phonetic": "/ˈpremɪs/",
+    "pos": "n.",
+    "meaning": "前提；假定；经营场所",
+    "example": "The entire business model rests on the premise that users value convenience over cost.",
+    "exampleCn": "整个商业模式建立在用户看重便利性胜过成本的前提之上。"
+  },
+  {
+    "id": "d2-36",
+    "word": "consensus",
+    "phonetic": "/kənˈsensəs/",
+    "pos": "n.",
+    "meaning": "共识；一致意见",
+    "example": "There is a broad scientific consensus on the benefits of early childhood immunization.",
+    "exampleCn": "科学界对儿童早期免疫接种的益处已达成广泛共识。"
+  },
+  {
+    "id": "d2-37",
+    "word": "fallacy",
+    "phonetic": "/ˈfæləsi/",
+    "pos": "n.",
+    "meaning": "谬论；谬误；错误观念",
+    "example": "Assuming that longer working hours always boost productivity is a common fallacy.",
+    "exampleCn": "认为更长的工作时间总能提高生产率是一个常见的谬误。"
+  },
+  {
+    "id": "d2-38",
+    "word": "dilemma",
+    "phonetic": "/dɪˈlemə/",
+    "pos": "n.",
+    "meaning": "进退两难的境地；困境",
+    "example": "Developing nations face the dilemma of balancing industrial growth with conservation.",
+    "exampleCn": "发展中国家面临着在工业增长与生态保护之间取得平衡的两难境地。"
+  },
+  {
+    "id": "d2-39",
+    "word": "paradox",
+    "phonetic": "/ˈpærədɒks/",
+    "pos": "n.",
+    "meaning": "悖论；自相矛盾的事物",
+    "example": "The paradox of choice suggests that too many options can actually lower satisfaction.",
+    "exampleCn": "选择悖论表明，过多的选择反而会降低满意度。"
+  },
+  {
+    "id": "d2-40",
+    "word": "critique",
+    "phonetic": "/krɪˈtiːk/",
+    "pos": "n./v.",
+    "meaning": "批判；评论；详尽评析",
+    "example": "The article offers a sharp critique of standardized testing in higher education.",
+    "exampleCn": "这篇文章对高等教育中的标准化考试进行了尖锐的批判。"
+  },
+  {
+    "id": "d2-41",
+    "word": "stance",
+    "phonetic": "/stɑːns/",
+    "pos": "n.",
+    "meaning": "立场；态度；姿态",
+    "example": "The organization adopted a firm stance against deceptive marketing practices.",
+    "exampleCn": "该组织对欺骗性营销行为采取了坚定的反对立场。"
+  },
+  {
+    "id": "d2-42",
+    "word": "doctrine",
+    "phonetic": "/ˈdɒktrɪn/",
+    "pos": "n.",
+    "meaning": "教条；学说；主义",
+    "example": "Rigid adherence to outdated economic doctrines hindered timely policy adjustments.",
+    "exampleCn": "死守过时的经济教条阻碍了及时的政策调整。"
+  },
+  {
+    "id": "d2-43",
+    "word": "hypothetical",
+    "phonetic": "/ˌhaɪpəˈθetɪkl/",
+    "pos": "adj.",
+    "meaning": "假设的；假定的",
+    "example": "The professor used a hypothetical scenario to illustrate ethical decision-making.",
+    "exampleCn": "教授用一个假设的情景来说明伦理决策过程。"
+  },
+  {
+    "id": "d2-44",
+    "word": "subjective",
+    "phonetic": "/səbˈdʒektɪv/",
+    "pos": "adj.",
+    "meaning": "主观的；个人感受的",
+    "example": "Artistic merit is largely subjective and varies across cultural backgrounds.",
+    "exampleCn": "艺术价值在很大程度上是主观的，因文化背景而异。"
+  },
+  {
+    "id": "d2-45",
+    "word": "objective",
+    "phonetic": "/əbˈdʒektɪv/",
+    "pos": "adj./n.",
+    "meaning": "客观的；目标；宗旨",
+    "example": "Journalists strive to provide an objective account based on verifiable facts.",
+    "exampleCn": "记者力求根据可核实的事实提供客观的报道。"
+  },
+  {
+    "id": "d2-46",
+    "word": "nuanced",
+    "phonetic": "/ˈnjuːɑːnst/",
+    "pos": "adj.",
+    "meaning": "细致入微的；有微妙差别的",
+    "example": "Complex social issues demand a nuanced analysis rather than simplistic slogans.",
+    "exampleCn": "复杂的社会问题需要细致入微的分析，而不是简单化的口号。"
+  },
+  {
+    "id": "d2-47",
+    "word": "unwarranted",
+    "phonetic": "/ʌnˈwɒrəntɪd/",
+    "pos": "adj.",
+    "meaning": "毫无根据的；不必要的",
+    "example": "Public panic over the minor supply delay proved to be completely unwarranted.",
+    "exampleCn": "事实证明，公众对此次轻微供应延迟的恐慌完全没有必要。"
+  },
+  {
+    "id": "d2-48",
+    "word": "legitimate",
+    "phonetic": "/lɪˈdʒɪtɪmət/",
+    "pos": "adj.",
+    "meaning": "合理的；合法的；正当的",
+    "example": "Residents raised legitimate concerns about noise pollution from the new highway.",
+    "exampleCn": "居民们对新建高速公路带来的噪音污染提出了合理的担忧。"
+  },
+  {
+    "id": "d2-49",
+    "word": "irrelevant",
+    "phonetic": "/ɪˈreləvənt/",
+    "pos": "adj.",
+    "meaning": "不相关的；切题之外的",
+    "example": "Personal anecdotes are largely irrelevant when evaluating large-scale clinical data.",
+    "exampleCn": "在评估大规模临床数据时，个人轶事基本上是不相关的。"
+  },
+  {
+    "id": "d2-50",
+    "word": "prejudice",
+    "phonetic": "/ˈpredʒudɪs/",
+    "pos": "n./v.",
+    "meaning": "偏见；成见；损害",
+    "example": "Blind hiring practices help reduce unconscious prejudice during recruitment.",
+    "exampleCn": "盲聘做法有助于减少招聘过程中的无意识偏见。"
+  }
+]

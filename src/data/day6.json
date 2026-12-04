@@ -1,0 +1,452 @@
+[
+  {
+    "id": "d6-01",
+    "word": "algorithm",
+    "phonetic": "/ˈælɡərɪðəm/",
+    "pos": "n.",
+    "meaning": "算法；计算程序",
+    "example": "Recommendation algorithms curate content based on a user's past viewing habits.",
+    "exampleCn": "推荐算法根据用户过去的观看习惯来筛选内容。"
+  },
+  {
+    "id": "d6-02",
+    "word": "automation",
+    "phonetic": "/ˌɔːtəˈmeɪʃn/",
+    "pos": "n.",
+    "meaning": "自动化；自动控制",
+    "example": "Warehouse automation has dramatically increased order fulfillment speed.",
+    "exampleCn": "仓库自动化极大地提高了订单履约速度。"
+  },
+  {
+    "id": "d6-03",
+    "word": "simulate",
+    "phonetic": "/ˈsɪmjuleɪt/",
+    "pos": "v.",
+    "meaning": "模拟；模仿；假装",
+    "example": "Supercomputers simulate extreme weather events to improve hurricane forecasting.",
+    "exampleCn": "超级计算机模拟极端天气事件以改进飓风预报。"
+  },
+  {
+    "id": "d6-04",
+    "word": "prototype",
+    "phonetic": "/ˈprəʊtətaɪp/",
+    "pos": "n.",
+    "meaning": "原型；雏形；样本",
+    "example": "The engineering team built a working prototype of the solid-state battery in six months.",
+    "exampleCn": "工程团队在六个月内制造出了固态电池的工作原型。"
+  },
+  {
+    "id": "d6-05",
+    "word": "empirical",
+    "phonetic": "/ɪmˈpɪrɪkl/",
+    "pos": "adj.",
+    "meaning": "实证的；经验主义的；以实验为依据的",
+    "example": "Policy decisions should be grounded in empirical evidence rather than anecdotal stories.",
+    "exampleCn": "政策决策应基于实证证据，而非零散的传闻故事。"
+  },
+  {
+    "id": "d6-06",
+    "word": "hypothesis",
+    "phonetic": "/haɪˈpɒθəsɪs/",
+    "pos": "n.",
+    "meaning": "假说；假设；猜想",
+    "example": "The researchers designed a double-blind experiment to test their initial hypothesis.",
+    "exampleCn": "研究人员设计了一项双盲实验来检验他们的初步假说。"
+  },
+  {
+    "id": "d6-07",
+    "word": "methodology",
+    "phonetic": "/ˌmeθəˈdɒlədʒi/",
+    "pos": "n.",
+    "meaning": "方法论；一套方法",
+    "example": "Reviewers praised the study for its transparent data collection methodology.",
+    "exampleCn": "审稿人称赞该研究透明的数据收集方法。"
+  },
+  {
+    "id": "d6-08",
+    "word": "replicate",
+    "phonetic": "/ˈreplɪkeɪt/",
+    "pos": "v.",
+    "meaning": "复制；重复（实验）；再现",
+    "example": "Independent labs must be able to replicate experimental results for findings to hold.",
+    "exampleCn": "独立实验室必须能够重复实验结果，研究结论才能成立。"
+  },
+  {
+    "id": "d6-09",
+    "word": "anomaly",
+    "phonetic": "/əˈnɒməli/",
+    "pos": "n.",
+    "meaning": "异常；反常现象；不规则",
+    "example": "Astronomers noticed a gravitational anomaly that hinted at an unseen exoplanet.",
+    "exampleCn": "天文学家注意到一个引力异常，这暗示了一颗未被观测到的系外行星。"
+  },
+  {
+    "id": "d6-10",
+    "word": "specimen",
+    "phonetic": "/ˈspesɪmən/",
+    "pos": "n.",
+    "meaning": "标本；样本；样品",
+    "example": "Botanists preserved the rare plant specimen in a climate-controlled vault.",
+    "exampleCn": "植物学家将这种珍稀植物标本保存在恒温恒湿库中。"
+  },
+  {
+    "id": "d6-11",
+    "word": "breakthrough",
+    "phonetic": "/ˈbreɪkθruː/",
+    "pos": "n.",
+    "meaning": "突破；重大进展",
+    "example": "A breakthrough in gene editing offers hope for treating inherited blood disorders.",
+    "exampleCn": "基因编辑领域的突破为治疗遗传性血液疾病带来了希望。"
+  },
+  {
+    "id": "d6-12",
+    "word": "patent",
+    "phonetic": "/ˈpætnt/",
+    "pos": "n./v.",
+    "meaning": "专利；获得专利；显而易见的",
+    "example": "Universities often license patented inventions to commercial startups.",
+    "exampleCn": "大学经常将获得专利的发明授权给商业初创公司。"
+  },
+  {
+    "id": "d6-13",
+    "word": "encryption",
+    "phonetic": "/ɪnˈkrɪpʃn/",
+    "pos": "n.",
+    "meaning": "加密；编码",
+    "example": "End-to-end encryption protects private messages from unauthorized interception.",
+    "exampleCn": "端到端加密保护私人消息免受未经授权的截获。"
+  },
+  {
+    "id": "d6-14",
+    "word": "vulnerability",
+    "phonetic": "/ˌvʌlnərəˈbɪləti/",
+    "pos": "n.",
+    "meaning": "漏洞；脆弱性；易受攻击性",
+    "example": "Security researchers disclosed a critical software vulnerability before hackers exploited it.",
+    "exampleCn": "安全研究人员在黑客利用之前披露了一个关键软件漏洞。"
+  },
+  {
+    "id": "d6-15",
+    "word": "surveillance",
+    "phonetic": "/sɜːˈveɪləns/",
+    "pos": "n.",
+    "meaning": "监视；监控；监督",
+    "example": "Widespread facial recognition surveillance has sparked fierce debates over civil privacy.",
+    "exampleCn": "广泛的人脸识别监控引发了关于公民隐私的激烈争论。"
+  },
+  {
+    "id": "d6-16",
+    "word": "artificial",
+    "phonetic": "/ˌɑːtɪˈfɪʃl/",
+    "pos": "adj.",
+    "meaning": "人工的；人造的；不自然的",
+    "example": "Artificial wetlands can filter urban stormwater runoff before it enters rivers.",
+    "exampleCn": "人工湿地可以在城市雨水径流进入河流之前对其进行过滤。"
+  },
+  {
+    "id": "d6-17",
+    "word": "synthetic",
+    "phonetic": "/sɪnˈθetɪk/",
+    "pos": "adj.",
+    "meaning": "合成的；人造的；综合的",
+    "example": "Synthetic fibers shed microscopic plastic particles during every laundry cycle.",
+    "exampleCn": "合成纤维在每次洗衣循环中都会脱落微小的塑料颗粒。"
+  },
+  {
+    "id": "d6-18",
+    "word": "biodegradable",
+    "phonetic": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+    "pos": "adj.",
+    "meaning": "可生物降解的",
+    "example": "Restaurants are switching to biodegradable containers made from sugarcane fiber.",
+    "exampleCn": "餐厅正在改用由甘蔗纤维制成的可生物降解容器。"
+  },
+  {
+    "id": "d6-19",
+    "word": "sustainable",
+    "phonetic": "/səˈsteɪnəbl/",
+    "pos": "adj.",
+    "meaning": "可持续的；能长期维持的",
+    "example": "Crop rotation is a sustainable farming practice that preserves soil fertility.",
+    "exampleCn": "轮作是一种能够保持土壤肥力的可持续耕作方式。"
+  },
+  {
+    "id": "d6-20",
+    "word": "renewable",
+    "phonetic": "/rɪˈnjuːəbl/",
+    "pos": "adj.",
+    "meaning": "可再生的；可续期的",
+    "example": "Grid storage batteries are essential for balancing intermittent renewable energy.",
+    "exampleCn": "电网储能电池对于平衡间歇性可再生能源至关重要。"
+  },
+  {
+    "id": "d6-21",
+    "word": "emission",
+    "phonetic": "/ɪˈmɪʃn/",
+    "pos": "n.",
+    "meaning": "排放；排放物；散发",
+    "example": "Electrifying public buses can cut urban carbon emissions significantly.",
+    "exampleCn": "公交车电动化能够显著减少城市的碳排放。"
+  },
+  {
+    "id": "d6-22",
+    "word": "contaminate",
+    "phonetic": "/kənˈtæmɪneɪt/",
+    "pos": "v.",
+    "meaning": "污染；弄脏；毒害",
+    "example": "Industrial runoff can contaminate groundwater supplies for decades.",
+    "exampleCn": "工业径流可能会污染地下水源长达数十年。"
+  },
+  {
+    "id": "d6-23",
+    "word": "deplete",
+    "phonetic": "/dɪˈpliːt/",
+    "pos": "v.",
+    "meaning": "耗尽；使枯竭；大量消耗",
+    "example": "Overfishing threatens to deplete coastal fish populations beyond recovery.",
+    "exampleCn": "过度捕捞有可能使沿海鱼类资源枯竭到无法恢复的地步。"
+  },
+  {
+    "id": "d6-24",
+    "word": "ecosystem",
+    "phonetic": "/ˈiːkəʊsɪstəm/",
+    "pos": "n.",
+    "meaning": "生态系统",
+    "example": "Reintroducing native predators helped restore balance to the forest ecosystem.",
+    "exampleCn": "重新引入本土捕食者有助于恢复森林生态系统的平衡。"
+  },
+  {
+    "id": "d6-25",
+    "word": "biodiversity",
+    "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+    "pos": "n.",
+    "meaning": "生物多样性",
+    "example": "Protecting tropical rainforests is critical for preserving global biodiversity.",
+    "exampleCn": "保护热带雨林对于维护全球生物多样性至关重要。"
+  },
+  {
+    "id": "d6-26",
+    "word": "habitat",
+    "phonetic": "/ˈhæbɪtæt/",
+    "pos": "n.",
+    "meaning": "栖息地；产地",
+    "example": "Highway construction fragmented the wildlife habitat, isolating several mammal species.",
+    "exampleCn": "高速公路建设割裂了野生动物栖息地，使几种哺乳动物陷入孤立。"
+  },
+  {
+    "id": "d6-27",
+    "word": "extinction",
+    "phonetic": "/ɪkˈstɪŋkʃn/",
+    "pos": "n.",
+    "meaning": "灭绝；消亡",
+    "example": "Conservationists are racing to save endangered amphibians from extinction.",
+    "exampleCn": "自然保护主义者正争分夺秒地拯救濒危两栖动物免于灭绝。"
+  },
+  {
+    "id": "d6-28",
+    "word": "deforestation",
+    "phonetic": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+    "pos": "n.",
+    "meaning": "滥伐森林；毁林",
+    "example": "Satellite monitoring helps authorities detect illegal deforestation in real time.",
+    "exampleCn": "卫星监测帮助当局实时发现非法毁林行为。"
+  },
+  {
+    "id": "d6-29",
+    "word": "drought",
+    "phonetic": "/draʊt/",
+    "pos": "n.",
+    "meaning": "干旱；旱灾；长期缺乏",
+    "example": "Severe drought forced farmers to adopt drip irrigation to conserve water.",
+    "exampleCn": "严重干旱迫使农民采用滴灌技术以节约用水。"
+  },
+  {
+    "id": "d6-30",
+    "word": "glacier",
+    "phonetic": "/ˈɡlæsiə(r)/",
+    "pos": "n.",
+    "meaning": "冰川；冰河",
+    "example": "Melting mountain glaciers threaten seasonal water supplies for millions downstream.",
+    "exampleCn": "高山冰川融化威胁着下游数百万人的季节性水源供应。"
+  },
+  {
+    "id": "d6-31",
+    "word": "recycle",
+    "phonetic": "/ˌriːˈsaɪkl/",
+    "pos": "v.",
+    "meaning": "回收利用；再循环",
+    "example": "Advanced sorting plants can recycle aluminum cans with minimal energy loss.",
+    "exampleCn": "先进的分拣工厂能够以极低的能量损耗回收铝罐。"
+  },
+  {
+    "id": "d6-32",
+    "word": "conservation",
+    "phonetic": "/ˌkɒnsəˈveɪʃn/",
+    "pos": "n.",
+    "meaning": "保护；节约；守恒",
+    "example": "Marine conservation zones allow depleted reefs time to regenerate naturally.",
+    "exampleCn": "海洋保护区让受损的珊瑚礁有时间自然再生。"
+  },
+  {
+    "id": "d6-33",
+    "word": "geothermal",
+    "phonetic": "/ˌdʒiːəʊˈθɜːml/",
+    "pos": "adj.",
+    "meaning": "地热的；地热能的",
+    "example": "Iceland relies heavily on geothermal energy to heat homes and greenhouses.",
+    "exampleCn": "冰岛高度依赖地热能为住宅和温室供暖。"
+  },
+  {
+    "id": "d6-34",
+    "word": "solar",
+    "phonetic": "/ˈsəʊlə(r)/",
+    "pos": "adj.",
+    "meaning": "太阳的；太阳能的",
+    "example": "Falling photovoltaic panel prices have made rooftop solar accessible to households.",
+    "exampleCn": "光伏板价格的下降使屋顶太阳能走进了普通家庭。"
+  },
+  {
+    "id": "d6-35",
+    "word": "radiation",
+    "phonetic": "/ˌreɪdiˈeɪʃn/",
+    "pos": "n.",
+    "meaning": "辐射；放射线",
+    "example": "Spacecraft shielding protects astronauts from harmful cosmic radiation.",
+    "exampleCn": "航天器屏蔽层保护宇航员免受有害宇宙辐射的伤害。"
+  },
+  {
+    "id": "d6-36",
+    "word": "genetic",
+    "phonetic": "/dʒəˈnetɪk/",
+    "pos": "adj.",
+    "meaning": "遗传的；基因的",
+    "example": "Genetic screening helps physicians tailor cancer therapies to individual patients.",
+    "exampleCn": "基因筛查帮助医生为患者量身定制癌症治疗方案。"
+  },
+  {
+    "id": "d6-37",
+    "word": "mutation",
+    "phonetic": "/mjuːˈteɪʃn/",
+    "pos": "n.",
+    "meaning": "突变；变异",
+    "example": "Viral mutations require vaccine developers to update seasonal formulas regularly.",
+    "exampleCn": "病毒突变要求疫苗研发人员定期更新季节性配方。"
+  },
+  {
+    "id": "d6-38",
+    "word": "diagnostic",
+    "phonetic": "/ˌdaɪəɡˈnɒstɪk/",
+    "pos": "adj./n.",
+    "meaning": "诊断的；判断的；诊断方法",
+    "example": "AI-assisted diagnostic tools help radiologists spot early signs of lung disease.",
+    "exampleCn": "人工智能辅助诊断工具帮助放射科医生发现肺部疾病的早期迹象。"
+  },
+  {
+    "id": "d6-39",
+    "word": "quantum",
+    "phonetic": "/ˈkwɒntəm/",
+    "pos": "n./adj.",
+    "meaning": "量子；微粒；极微小的量",
+    "example": "Quantum computing promises to solve molecular simulations beyond classical machines.",
+    "exampleCn": "量子计算有望解决传统计算机无法完成的分子模拟问题。"
+  },
+  {
+    "id": "d6-40",
+    "word": "bandwidth",
+    "phonetic": "/ˈbændwɪdθ/",
+    "pos": "n.",
+    "meaning": "带宽；频带宽度；精力",
+    "example": "High-speed fiber networks provide the bandwidth needed for telemedicine.",
+    "exampleCn": "高速光纤网络提供了远程医疗所需的带宽。"
+  },
+  {
+    "id": "d6-41",
+    "word": "interface",
+    "phonetic": "/ˈɪntəfeɪs/",
+    "pos": "n./v.",
+    "meaning": "界面；接口；交互",
+    "example": "An intuitive user interface lowers the learning curve for elderly smartphone users.",
+    "exampleCn": "直观的用户界面降低了老年智能手机用户的学习门槛。"
+  },
+  {
+    "id": "d6-42",
+    "word": "latency",
+    "phonetic": "/ˈleɪtənsi/",
+    "pos": "n.",
+    "meaning": "延迟；潜伏期",
+    "example": "Low network latency is essential for real-time remote surgical robotics.",
+    "exampleCn": "低网络延迟对于实时远程手术机器人至关重要。"
+  },
+  {
+    "id": "d6-43",
+    "word": "innovative",
+    "phonetic": "/ˈɪnəveɪtɪv/",
+    "pos": "adj.",
+    "meaning": "创新的；富有革新精神的",
+    "example": "The architecture firm won awards for its innovative use of recycled timber.",
+    "exampleCn": "这家建筑公司因创新性地使用再生木材而获奖。"
+  },
+  {
+    "id": "d6-44",
+    "word": "cutting-edge",
+    "phonetic": "/ˌkʌtɪŋ ˈedʒ/",
+    "pos": "adj.",
+    "meaning": "尖端的；最前沿的",
+    "example": "The laboratory is equipped with cutting-edge electron microscopes.",
+    "exampleCn": "该实验室配备了最尖端的电子显微镜。"
+  },
+  {
+    "id": "d6-45",
+    "word": "interdisciplinary",
+    "phonetic": "/ˌɪntəˈdɪsəplɪnəri/",
+    "pos": "adj.",
+    "meaning": "跨学科的",
+    "example": "Climate science requires interdisciplinary collaboration among physicists, biologists, and economists.",
+    "exampleCn": "气候科学需要物理学家、生物学家和经济学家之间的跨学科合作。"
+  },
+  {
+    "id": "d6-46",
+    "word": "correlation",
+    "phonetic": "/ˌkɒrəˈleɪʃn/",
+    "pos": "n.",
+    "meaning": "相关性；相互关系",
+    "example": "Statisticians always remind students that correlation does not imply causation.",
+    "exampleCn": "统计学家总是提醒学生，相关性并不意味着因果关系。"
+  },
+  {
+    "id": "d6-47",
+    "word": "causation",
+    "phonetic": "/kɔːˈzeɪʃn/",
+    "pos": "n.",
+    "meaning": "因果关系；原因",
+    "example": "Randomized controlled trials are the gold standard for establishing causation.",
+    "exampleCn": "随机对照试验是确立因果关系的黄金标准。"
+  },
+  {
+    "id": "d6-48",
+    "word": "variable",
+    "phonetic": "/ˈveəriəbl/",
+    "pos": "n./adj.",
+    "meaning": "变量；易变的；可变的",
+    "example": "Researchers controlled for age and income as confounding variables in the study.",
+    "exampleCn": "研究人员在研究中将年龄和收入作为混杂变量进行了控制。"
+  },
+  {
+    "id": "d6-49",
+    "word": "calibration",
+    "phonetic": "/ˌkælɪˈbreɪʃn/",
+    "pos": "n.",
+    "meaning": "校准；标定；刻度",
+    "example": "Air quality sensors require periodic calibration to maintain measurement accuracy.",
+    "exampleCn": "空气质量传感器需要定期校准以保持测量精度。"
+  },
+  {
+    "id": "d6-50",
+    "word": "biometric",
+    "phonetic": "/ˌbaɪəʊˈmetrɪk/",
+    "pos": "adj.",
+    "meaning": "生物特征的；生物识别的",
+    "example": "Biometric authentication uses fingerprints or facial geometry to verify user identity.",
+    "exampleCn": "生物特征认证使用指纹或面部几何特征来验证用户身份。"
+  }
+]

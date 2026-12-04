@@ -1,0 +1,452 @@
+[
+  {
+    "id": "d3-01",
+    "word": "ubiquitous",
+    "phonetic": "/juːˈbɪkwɪtəs/",
+    "pos": "adj.",
+    "meaning": "无处不在的；普遍存在的",
+    "example": "QR code payments have become ubiquitous across street markets and luxury boutiques alike.",
+    "exampleCn": "二维码支付在街头市场和高端精品店中已变得无处不在。"
+  },
+  {
+    "id": "d3-02",
+    "word": "unprecedented",
+    "phonetic": "/ʌnˈpresɪdentɪd/",
+    "pos": "adj.",
+    "meaning": "史无前例的；空前的",
+    "example": "Global temperatures reached unprecedented highs during the summer heatwave.",
+    "exampleCn": "夏季热浪期间，全球气温达到了史无前例的高点。"
+  },
+  {
+    "id": "d3-03",
+    "word": "inherent",
+    "phonetic": "/ɪnˈhɪərənt/",
+    "pos": "adj.",
+    "meaning": "固有的；内在的；与生俱来的",
+    "example": "Every technological breakthrough carries inherent risks alongside its promised benefits.",
+    "exampleCn": "每一项技术突破在带来预期收益的同时，都伴随固有风险。"
+  },
+  {
+    "id": "d3-04",
+    "word": "intrinsic",
+    "phonetic": "/ɪnˈtrɪnzɪk/",
+    "pos": "adj.",
+    "meaning": "固有的；本质的；内在的",
+    "example": "Curiosity provides intrinsic motivation that outlasts external rewards like grades.",
+    "exampleCn": "好奇心提供的内在动力比分数等外部奖励更持久。"
+  },
+  {
+    "id": "d3-05",
+    "word": "paramount",
+    "phonetic": "/ˈpærəmaʊnt/",
+    "pos": "adj.",
+    "meaning": "至关重要的；至高无上的",
+    "example": "Passenger safety remains of paramount importance in commercial aviation.",
+    "exampleCn": "乘客安全在商业航空中始终具有至高无上的重要性。"
+  },
+  {
+    "id": "d3-06",
+    "word": "indispensable",
+    "phonetic": "/ˌɪndɪˈspensəbl/",
+    "pos": "adj.",
+    "meaning": "不可或缺的；必需的",
+    "example": "Critical thinking has become an indispensable skill in an era of information overload.",
+    "exampleCn": "在信息过载的时代，批判性思维已成为不可或缺的能力。"
+  },
+  {
+    "id": "d3-07",
+    "word": "trivial",
+    "phonetic": "/ˈtrɪviəl/",
+    "pos": "adj.",
+    "meaning": "琐碎的；微不足道的",
+    "example": "Managers should not let trivial administrative details distract from strategic goals.",
+    "exampleCn": "管理者不应让琐碎的行政细节分散对战略目标的注意力。"
+  },
+  {
+    "id": "d3-08",
+    "word": "negligible",
+    "phonetic": "/ˈneɡlɪdʒəbl/",
+    "pos": "adj.",
+    "meaning": "微不足道的；可以忽略的",
+    "example": "The difference in battery life between the two models was statistically negligible.",
+    "exampleCn": "两款机型在电池续航上的差异在统计学上微乎其微。"
+  },
+  {
+    "id": "d3-09",
+    "word": "profound",
+    "phonetic": "/prəˈfaʊnd/",
+    "pos": "adj.",
+    "meaning": "深刻的；深远的；渊博的",
+    "example": "Automation is having a profound impact on the structure of middle-skill jobs.",
+    "exampleCn": "自动化正在对中等技能岗位的结构产生深远影响。"
+  },
+  {
+    "id": "d3-10",
+    "word": "superficial",
+    "phonetic": "/ˌsuːpəˈfɪʃl/",
+    "pos": "adj.",
+    "meaning": "肤浅的；表面的；浅层的",
+    "example": "Skimming headlines gives only a superficial understanding of complex policy debates.",
+    "exampleCn": "浏览标题只能对复杂的政策辩论产生肤浅的了解。"
+  },
+  {
+    "id": "d3-11",
+    "word": "ambiguous",
+    "phonetic": "/æmˈbɪɡjuəs/",
+    "pos": "adj.",
+    "meaning": "模棱两可的；含糊不清的",
+    "example": "Ambiguous contract clauses often lead to costly legal disputes later on.",
+    "exampleCn": "模棱两可的合同条款日后往往会导致代价高昂的法律纠纷。"
+  },
+  {
+    "id": "d3-12",
+    "word": "explicit",
+    "phonetic": "/ɪkˈsplɪsɪt/",
+    "pos": "adj.",
+    "meaning": "明确的；清晰的；直率的",
+    "example": "The platform must obtain explicit user consent before sharing location data.",
+    "exampleCn": "该平台在共享位置数据前必须获得用户的明确同意。"
+  },
+  {
+    "id": "d3-13",
+    "word": "implicit",
+    "phonetic": "/ɪmˈplɪsɪt/",
+    "pos": "adj.",
+    "meaning": "含蓄的；隐含的；绝对的",
+    "example": "There was an implicit understanding that overtime would be compensated with time off.",
+    "exampleCn": "大家心照不宣地认为加班会以调休作为补偿。"
+  },
+  {
+    "id": "d3-14",
+    "word": "tangible",
+    "phonetic": "/ˈtændʒəbl/",
+    "pos": "adj.",
+    "meaning": "有形的；切实的；可感知的",
+    "example": "Voters want to see tangible improvements in public healthcare rather than vague pledges.",
+    "exampleCn": "选民希望看到公共医疗的切实改善，而非空洞的承诺。"
+  },
+  {
+    "id": "d3-15",
+    "word": "intangible",
+    "phonetic": "/ɪnˈtændʒəbl/",
+    "pos": "adj.",
+    "meaning": "无形的；难以捉摸的",
+    "example": "Brand reputation is an intangible asset that takes decades to build.",
+    "exampleCn": "品牌声誉是一项需要数十年才能建立的无形资产。"
+  },
+  {
+    "id": "d3-16",
+    "word": "vulnerable",
+    "phonetic": "/ˈvʌlnərəbl/",
+    "pos": "adj.",
+    "meaning": "脆弱的；易受伤害的",
+    "example": "Elderly residents living alone are especially vulnerable during extreme winter cold.",
+    "exampleCn": "独居老人在极端严寒的冬季尤其脆弱。"
+  },
+  {
+    "id": "d3-17",
+    "word": "resilient",
+    "phonetic": "/rɪˈzɪliənt/",
+    "pos": "adj.",
+    "meaning": "有韧性的；能迅速恢复的",
+    "example": "Diversified local economies proved far more resilient during the global downturn.",
+    "exampleCn": "多元化的地方经济在全球衰退期间表现出了更强的韧性。"
+  },
+  {
+    "id": "d3-18",
+    "word": "fragile",
+    "phonetic": "/ˈfrædʒaɪl/",
+    "pos": "adj.",
+    "meaning": "脆弱的；易碎的；不稳固的",
+    "example": "Coral reefs are fragile ecosystems highly sensitive to ocean warming.",
+    "exampleCn": "珊瑚礁是对海洋变暖高度敏感的脆弱生态系统。"
+  },
+  {
+    "id": "d3-19",
+    "word": "robust",
+    "phonetic": "/rəʊˈbʌst/",
+    "pos": "adj.",
+    "meaning": "强劲的；稳健的；结实的",
+    "example": "A robust cybersecurity framework is essential for modern financial institutions.",
+    "exampleCn": "稳健的网络安全框架对现代金融机构至关重要。"
+  },
+  {
+    "id": "d3-20",
+    "word": "versatile",
+    "phonetic": "/ˈvɜːsətaɪl/",
+    "pos": "adj.",
+    "meaning": "多才多艺的；多用途的；通用的",
+    "example": "Graphene is a versatile material with applications from batteries to medical sensors.",
+    "exampleCn": "石墨烯是一种用途广泛的材料，应用于从电池到医疗传感器的诸多领域。"
+  },
+  {
+    "id": "d3-21",
+    "word": "obsolete",
+    "phonetic": "/ˌɒbsəˈliːt/",
+    "pos": "adj.",
+    "meaning": "过时的；被淘汰的",
+    "example": "Rapid software updates quickly render older hardware models obsolete.",
+    "exampleCn": "快速的软件更新很快就会使旧款硬件型号过时。"
+  },
+  {
+    "id": "d3-22",
+    "word": "prevalent",
+    "phonetic": "/ˈprevələnt/",
+    "pos": "adj.",
+    "meaning": "普遍的；盛行的；流行的",
+    "example": "Sedentary lifestyles have become increasingly prevalent among office workers.",
+    "exampleCn": "久坐不动的生活方式在办公室职员中变得越来越普遍。"
+  },
+  {
+    "id": "d3-23",
+    "word": "scarce",
+    "phonetic": "/skeəs/",
+    "pos": "adj.",
+    "meaning": "稀缺的；缺乏的；罕见的",
+    "example": "Freshwater resources are growing scarce in arid agricultural regions.",
+    "exampleCn": "在干旱的农业地区，淡水资源正变得日益稀缺。"
+  },
+  {
+    "id": "d3-24",
+    "word": "abundant",
+    "phonetic": "/əˈbʌndənt/",
+    "pos": "adj.",
+    "meaning": "丰富的；充裕的；大量的",
+    "example": "The region enjoys abundant sunshine, making it ideal for solar power generation.",
+    "exampleCn": "该地区阳光充足，非常适合发展太阳能发电。"
+  },
+  {
+    "id": "d3-25",
+    "word": "stringent",
+    "phonetic": "/ˈstrɪndʒənt/",
+    "pos": "adj.",
+    "meaning": "严格的；严厉的；紧缩的",
+    "example": "Automakers must meet stringent emission standards to sell vehicles in the EU.",
+    "exampleCn": "汽车制造商必须达到严格的排放标准才能在欧盟销售汽车。"
+  },
+  {
+    "id": "d3-26",
+    "word": "lenient",
+    "phonetic": "/ˈliːniənt/",
+    "pos": "adj.",
+    "meaning": "宽容的；仁慈的；宽松的",
+    "example": "Critics argued that the court's lenient fine failed to deter corporate pollution.",
+    "exampleCn": "批评者认为法院从轻罚款未能有效威慑企业污染行为。"
+  },
+  {
+    "id": "d3-27",
+    "word": "rigorous",
+    "phonetic": "/ˈrɪɡərəs/",
+    "pos": "adj.",
+    "meaning": "严谨的；严密的；严格的",
+    "example": "Every new drug undergoes rigorous clinical testing before receiving regulatory approval.",
+    "exampleCn": "每种新药在获得监管批准前都要经过严格的临床测试。"
+  },
+  {
+    "id": "d3-28",
+    "word": "chronic",
+    "phonetic": "/ˈkrɒnɪk/",
+    "pos": "adj.",
+    "meaning": "慢性的；长期的；积习难改的",
+    "example": "Chronic underfunding has left many rural clinics struggling to retain doctors.",
+    "exampleCn": "长期资金不足使许多农村诊所难以留住医生。"
+  },
+  {
+    "id": "d3-29",
+    "word": "acute",
+    "phonetic": "/əˈkjuːt/",
+    "pos": "adj.",
+    "meaning": "严重的；敏锐的；急性的",
+    "example": "The city faces an acute shortage of affordable housing near major transit hubs.",
+    "exampleCn": "该市主要交通枢纽附近面临严重的经济适用房短缺。"
+  },
+  {
+    "id": "d3-30",
+    "word": "transient",
+    "phonetic": "/ˈtrænziənt/",
+    "pos": "adj.",
+    "meaning": "短暂的；暂时的；瞬息的",
+    "example": "Economists debated whether the spike in inflation would be transient or persistent.",
+    "exampleCn": "经济学家们争论通胀飙升究竟是暂时的还是持续的。"
+  },
+  {
+    "id": "d3-31",
+    "word": "perpetual",
+    "phonetic": "/pəˈpetʃuəl/",
+    "pos": "adj.",
+    "meaning": "永久的；不断的；无休止的",
+    "example": "Constant smartphone notifications keep many people in a state of perpetual distraction.",
+    "exampleCn": "不断的智能手机通知使许多人处于持续分心的状态。"
+  },
+  {
+    "id": "d3-32",
+    "word": "ephemeral",
+    "phonetic": "/ɪˈfemərəl/",
+    "pos": "adj.",
+    "meaning": "转瞬即逝的；短命的",
+    "example": "Viral internet fame is often ephemeral, fading within a matter of weeks.",
+    "exampleCn": "网络爆红往往转瞬即逝，几周内便会消退。"
+  },
+  {
+    "id": "d3-33",
+    "word": "homogeneous",
+    "phonetic": "/ˌhɒməˈdʒiːniəs/",
+    "pos": "adj.",
+    "meaning": "同质的；单一的；均匀的",
+    "example": "Suburban neighborhoods are rarely as homogeneous as popular stereotypes suggest.",
+    "exampleCn": "郊区社区很少像大众刻板印象中所认为的那样高度同质化。"
+  },
+  {
+    "id": "d3-34",
+    "word": "heterogeneous",
+    "phonetic": "/ˌhetərəˈdʒiːniəs/",
+    "pos": "adj.",
+    "meaning": "异质的；多元化的；混杂的",
+    "example": "Modern classrooms are increasingly heterogeneous in linguistic and cultural backgrounds.",
+    "exampleCn": "现代课堂在语言和文化背景上变得越来越多元化。"
+  },
+  {
+    "id": "d3-35",
+    "word": "compatible",
+    "phonetic": "/kəmˈpætəbl/",
+    "pos": "adj.",
+    "meaning": "兼容的；相容的；协调的",
+    "example": "High-speed rail development is fully compatible with long-term environmental goals.",
+    "exampleCn": "高速铁路的发展与长期环保目标是完全兼容的。"
+  },
+  {
+    "id": "d3-36",
+    "word": "disproportionate",
+    "phonetic": "/ˌdɪsprəˈpɔːʃənət/",
+    "pos": "adj.",
+    "meaning": "不成比例的；过分的",
+    "example": "Low-income households spend a disproportionate share of their income on basic utilities.",
+    "exampleCn": "低收入家庭将不成比例的收入用于基本水电燃气开销。"
+  },
+  {
+    "id": "d3-37",
+    "word": "exponential",
+    "phonetic": "/ˌekspəˈnenʃl/",
+    "pos": "adj.",
+    "meaning": "指数级的；急剧增长的",
+    "example": "Computing power has experienced exponential growth over the past half-century.",
+    "exampleCn": "过去半个世纪里，计算能力经历了指数级增长。"
+  },
+  {
+    "id": "d3-38",
+    "word": "marginal",
+    "phonetic": "/ˈmɑːdʒɪnəl/",
+    "pos": "adj.",
+    "meaning": "微小的；边缘的；边际的",
+    "example": "The new policy produced only marginal improvements in air quality.",
+    "exampleCn": "新政策对空气质量的改善微乎其微。"
+  },
+  {
+    "id": "d3-39",
+    "word": "substantial",
+    "phonetic": "/səbˈstænʃl/",
+    "pos": "adj.",
+    "meaning": "大量的；重大的；实质性的",
+    "example": "Reducing food waste requires substantial changes in both retail and household habits.",
+    "exampleCn": "减少食物浪费需要零售端和家庭习惯都发生实质性改变。"
+  },
+  {
+    "id": "d3-40",
+    "word": "conspicuous",
+    "phonetic": "/kənˈspɪkjuəs/",
+    "pos": "adj.",
+    "meaning": "显眼的；引人注目的；炫耀的",
+    "example": "Conspicuous consumption is gradually giving way to experience-focused spending.",
+    "exampleCn": "炫耀性消费正逐渐让位于注重体验的消费。"
+  },
+  {
+    "id": "d3-41",
+    "word": "subtle",
+    "phonetic": "/ˈsʌtl/",
+    "pos": "adj.",
+    "meaning": "微妙的；细微的；敏锐的",
+    "example": "Subtle differences in wording can dramatically alter how respondents answer surveys.",
+    "exampleCn": "措辞上的细微差异会极大地改变受访者回答调查的方式。"
+  },
+  {
+    "id": "d3-42",
+    "word": "predominant",
+    "phonetic": "/prɪˈdɒmɪnənt/",
+    "pos": "adj.",
+    "meaning": "占主导地位的；显著的",
+    "example": "Fossil fuels remain the predominant source of industrial energy in many nations.",
+    "exampleCn": "在许多国家，化石燃料仍然是工业能源的主导来源。"
+  },
+  {
+    "id": "d3-43",
+    "word": "integral",
+    "phonetic": "/ˈɪntɪɡrəl/",
+    "pos": "adj.",
+    "meaning": "不可或缺的；构成整体所需的",
+    "example": "Hands-on laboratory work is an integral part of undergraduate science curricula.",
+    "exampleCn": "动手实验是本科理科课程不可或缺的一部分。"
+  },
+  {
+    "id": "d3-44",
+    "word": "redundant",
+    "phonetic": "/rɪˈdʌndənt/",
+    "pos": "adj.",
+    "meaning": "多余的；冗余的；被裁员的",
+    "example": "Streamlining approval workflows eliminated several redundant administrative steps.",
+    "exampleCn": "简化审批流程消除了几个多余的行政步骤。"
+  },
+  {
+    "id": "d3-45",
+    "word": "detrimental",
+    "phonetic": "/ˌdetrɪˈmentl/",
+    "pos": "adj.",
+    "meaning": "有害的；不利的",
+    "example": "Excessive screen time before bed has a detrimental effect on sleep quality.",
+    "exampleCn": "睡前过长时间看屏幕对睡眠质量有不利影响。"
+  },
+  {
+    "id": "d3-46",
+    "word": "lucrative",
+    "phonetic": "/ˈluːkrətɪv/",
+    "pos": "adj.",
+    "meaning": "利润丰厚的；赚钱的",
+    "example": "Cloud computing has evolved into the tech giant's most lucrative business division.",
+    "exampleCn": "云计算已发展成为这家科技巨头利润最丰厚的业务部门。"
+  },
+  {
+    "id": "d3-47",
+    "word": "feasible",
+    "phonetic": "/ˈfiːzəbl/",
+    "pos": "adj.",
+    "meaning": "可行的；行得通的",
+    "example": "Engineers are testing whether underground hydrogen storage is economically feasible.",
+    "exampleCn": "工程师们正在测试地下储氢在经济上是否可行。"
+  },
+  {
+    "id": "d3-48",
+    "word": "viable",
+    "phonetic": "/ˈvaɪəbl/",
+    "pos": "adj.",
+    "meaning": "可行的；有生命力的；能存活的",
+    "example": "Plant-based proteins offer a commercially viable alternative to conventional livestock.",
+    "exampleCn": "植物蛋白为传统畜牧业提供了一种商业上可行的替代方案。"
+  },
+  {
+    "id": "d3-49",
+    "word": "erratic",
+    "phonetic": "/ɪˈrætɪk/",
+    "pos": "adj.",
+    "meaning": "不稳定的；古怪的；无规律的",
+    "example": "Erratic rainfall patterns have made seasonal crop planning much harder for farmers.",
+    "exampleCn": "不稳定的降雨模式使农民制定季节性作物种植计划变得更加困难。"
+  },
+  {
+    "id": "d3-50",
+    "word": "peculiar",
+    "phonetic": "/pɪˈkjuːliə(r)/",
+    "pos": "adj.",
+    "meaning": "特有的；奇特的；古怪的",
+    "example": "This architectural style is peculiar to coastal towns built in the nineteenth century.",
+    "exampleCn": "这种建筑风格是十九世纪建造的沿海城镇所特有的。"
+  }
+]

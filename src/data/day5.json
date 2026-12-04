@@ -1,0 +1,452 @@
+[
+  {
+    "id": "d5-01",
+    "word": "recession",
+    "phonetic": "/rɪˈseʃn/",
+    "pos": "n.",
+    "meaning": "经济衰退；不景气",
+    "example": "Small retailers are often the hardest hit during a prolonged economic recession.",
+    "exampleCn": "在长期的经济衰退期间，小型零售商往往受到的打击最为严重。"
+  },
+  {
+    "id": "d5-02",
+    "word": "inflation",
+    "phonetic": "/ɪnˈfleɪʃn/",
+    "pos": "n.",
+    "meaning": "通货膨胀；物价飞涨",
+    "example": "Persistent inflation has eroded the purchasing power of fixed-income retirees.",
+    "exampleCn": "持续的通货膨胀削弱了固定收入退休人员的购买力。"
+  },
+  {
+    "id": "d5-03",
+    "word": "prosperity",
+    "phonetic": "/prɒˈsperəti/",
+    "pos": "n.",
+    "meaning": "繁荣；兴旺；成功",
+    "example": "Broad access to quality education is a cornerstone of long-term national prosperity.",
+    "exampleCn": "广泛获得优质教育是国家长期繁荣的基石。"
+  },
+  {
+    "id": "d5-04",
+    "word": "entrepreneur",
+    "phonetic": "/ˌɒntrəprəˈnɜː(r)/",
+    "pos": "n.",
+    "meaning": "企业家；创业者",
+    "example": "Young entrepreneurs are increasingly launching ventures focused on sustainable packaging.",
+    "exampleCn": "年轻创业者越来越多地创办专注于可持续包装的企业。"
+  },
+  {
+    "id": "d5-05",
+    "word": "monopoly",
+    "phonetic": "/məˈnɒpəli/",
+    "pos": "n.",
+    "meaning": "垄断；专卖权",
+    "example": "Antitrust regulators aim to prevent digital platforms from forming a market monopoly.",
+    "exampleCn": "反垄断监管机构旨在防止数字平台形成市场垄断。"
+  },
+  {
+    "id": "d5-06",
+    "word": "commodity",
+    "phonetic": "/kəˈmɒdəti/",
+    "pos": "n.",
+    "meaning": "商品；大宗商品；日用品",
+    "example": "Clean water is treated as a vital public good rather than a mere commodity.",
+    "exampleCn": "清洁水被视为重要的公共产品，而非单纯的商品。"
+  },
+  {
+    "id": "d5-07",
+    "word": "subsidiary",
+    "phonetic": "/səbˈsɪdiəri/",
+    "pos": "n./adj.",
+    "meaning": "子公司；附属机构；次要的",
+    "example": "The automaker established a local subsidiary to oversee European battery production.",
+    "exampleCn": "该汽车制造商设立了一家当地子公司，负责监督欧洲的电池生产。"
+  },
+  {
+    "id": "d5-08",
+    "word": "merger",
+    "phonetic": "/ˈmɜːdʒə(r)/",
+    "pos": "n.",
+    "meaning": "合并；并购",
+    "example": "The proposed merger between the two airlines raised concerns over higher ticket fares.",
+    "exampleCn": "两家航空公司拟议中的合并引发了人们对机票价格上涨的担忧。"
+  },
+  {
+    "id": "d5-09",
+    "word": "revenue",
+    "phonetic": "/ˈrevənjuː/",
+    "pos": "n.",
+    "meaning": "营收；财政收入；税收",
+    "example": "Subscription services now generate a larger share of revenue than one-time software sales.",
+    "exampleCn": "订阅服务现在产生的营收份额超过了单次软件销售。"
+  },
+  {
+    "id": "d5-10",
+    "word": "deficit",
+    "phonetic": "/ˈdefɪsɪt/",
+    "pos": "n.",
+    "meaning": "赤字；逆差；亏空",
+    "example": "The municipal government pledged to narrow its budget deficit within three fiscal years.",
+    "exampleCn": "市政府承诺在三个财年内缩小预算赤字。"
+  },
+  {
+    "id": "d5-11",
+    "word": "surplus",
+    "phonetic": "/ˈsɜːpləs/",
+    "pos": "n./adj.",
+    "meaning": "盈余；顺差；过剩的",
+    "example": "A trade surplus boosted foreign exchange reserves and strengthened the local currency.",
+    "exampleCn": "贸易顺差增加了外汇储备，并使本币走强。"
+  },
+  {
+    "id": "d5-12",
+    "word": "tariff",
+    "phonetic": "/ˈtærɪf/",
+    "pos": "n.",
+    "meaning": "关税；收费标准",
+    "example": "Higher import tariffs on raw materials raised manufacturing costs across the board.",
+    "exampleCn": "原材料进口关税的提高全面推高了制造成本。"
+  },
+  {
+    "id": "d5-13",
+    "word": "bankruptcy",
+    "phonetic": "/ˈbæŋkrʌptsi/",
+    "pos": "n.",
+    "meaning": "破产；倒闭",
+    "example": "Mounting debt and declining foot traffic pushed the retail chain into bankruptcy.",
+    "exampleCn": "不断增加的债务和下降的客流量将这家零售连锁店推向了破产。"
+  },
+  {
+    "id": "d5-14",
+    "word": "venture",
+    "phonetic": "/ˈventʃə(r)/",
+    "pos": "n./v.",
+    "meaning": "风险投资；创业项目；敢于",
+    "example": "Venture capital funding for biotech startups rebounded strongly in the fourth quarter.",
+    "exampleCn": "第四季度对生物技术初创企业的风险投资强劲反弹。"
+  },
+  {
+    "id": "d5-15",
+    "word": "mortgage",
+    "phonetic": "/ˈmɔːɡɪdʒ/",
+    "pos": "n./v.",
+    "meaning": "按揭；抵押贷款",
+    "example": "Rising mortgage interest rates forced many first-time buyers to delay purchasing homes.",
+    "exampleCn": "不断上升的按揭利率迫使许多首次购房者推迟买房。"
+  },
+  {
+    "id": "d5-16",
+    "word": "dividend",
+    "phonetic": "/ˈdɪvɪdend/",
+    "pos": "n.",
+    "meaning": "股息；红利；回报",
+    "example": "Investing in preventive healthcare yields substantial long-term economic dividends.",
+    "exampleCn": "投资预防性医疗保健会产生可观的长期经济红利。"
+  },
+  {
+    "id": "d5-17",
+    "word": "demographic",
+    "phonetic": "/ˌdeməˈɡræfɪk/",
+    "pos": "adj./n.",
+    "meaning": "人口的；人口统计的；人群",
+    "example": "An aging demographic profile is reshaping pension and labor policies across East Asia.",
+    "exampleCn": "人口老龄化结构正在重塑整个东亚的养老金和劳动政策。"
+  },
+  {
+    "id": "d5-18",
+    "word": "urbanization",
+    "phonetic": "/ˌɜːbənaɪˈzeɪʃn/",
+    "pos": "n.",
+    "meaning": "城市化；都市化",
+    "example": "Rapid urbanization has created immense demand for affordable public transportation.",
+    "exampleCn": "快速的城市化对平价公共交通产生了巨大需求。"
+  },
+  {
+    "id": "d5-19",
+    "word": "disparity",
+    "phonetic": "/dɪˈspærəti/",
+    "pos": "n.",
+    "meaning": "差距；悬殊；不平等",
+    "example": "The digital disparity between metropolitan hubs and remote counties remains pronounced.",
+    "exampleCn": "大都市中心与偏远县区之间的数字鸿沟依然显著。"
+  },
+  {
+    "id": "d5-20",
+    "word": "hierarchy",
+    "phonetic": "/ˈhaɪərɑːki/",
+    "pos": "n.",
+    "meaning": "等级制度；层级结构",
+    "example": "Flat organizational structures reduce rigid hierarchy and speed up decision-making.",
+    "exampleCn": "扁平化的组织结构减少了僵化的层级制度并加快了决策速度。"
+  },
+  {
+    "id": "d5-21",
+    "word": "autonomy",
+    "phonetic": "/ɔːˈtɒnəmi/",
+    "pos": "n.",
+    "meaning": "自主权；自治；独立性",
+    "example": "Granting employees greater schedule autonomy often improves both morale and output.",
+    "exampleCn": "赋予员工更大的日程自主权通常会同时提高士气和产出。"
+  },
+  {
+    "id": "d5-22",
+    "word": "competence",
+    "phonetic": "/ˈkɒmpɪtəns/",
+    "pos": "n.",
+    "meaning": "能力；胜任力；专业素养",
+    "example": "Technical competence alone is rarely enough for senior roles without communication skills.",
+    "exampleCn": "若缺乏沟通技巧，仅靠技术能力很少能胜任高级职位。"
+  },
+  {
+    "id": "d5-23",
+    "word": "credential",
+    "phonetic": "/krəˈdenʃl/",
+    "pos": "n.",
+    "meaning": "资历；学历证明；证书",
+    "example": "Employers are placing greater value on practical portfolios alongside academic credentials.",
+    "exampleCn": "雇主在看重学历证书的同时，也越来越重视实际作品集。"
+  },
+  {
+    "id": "d5-24",
+    "word": "recruitment",
+    "phonetic": "/rɪˈkruːtmənt/",
+    "pos": "n.",
+    "meaning": "招聘；招募；吸收新成员",
+    "example": "Campus recruitment fairs help graduates connect directly with regional employers.",
+    "exampleCn": "校园招聘会帮助毕业生直接与地区雇主建立联系。"
+  },
+  {
+    "id": "d5-25",
+    "word": "turnover",
+    "phonetic": "/ˈtɜːnəʊvə(r)/",
+    "pos": "n.",
+    "meaning": "人员流动率；营业额",
+    "example": "Unsustainable workloads are the leading driver of high staff turnover in hospitality.",
+    "exampleCn": "不可持续的工作负荷是酒店业员工高流失率的主要原因。"
+  },
+  {
+    "id": "d5-26",
+    "word": "tenure",
+    "phonetic": "/ˈtenjə(r)/",
+    "pos": "n.",
+    "meaning": "任期；终身教职；占有期",
+    "example": "During her tenure as director, the research institute doubled its patent filings.",
+    "exampleCn": "在她担任所长期间，该研究所的专利申请量翻了一番。"
+  },
+  {
+    "id": "d5-27",
+    "word": "appraisal",
+    "phonetic": "/əˈpreɪzl/",
+    "pos": "n.",
+    "meaning": "评估；绩效考核；鉴价",
+    "example": "Annual performance appraisals work best when paired with regular constructive feedback.",
+    "exampleCn": "年度绩效考核与定期建设性反馈相结合时效果最佳。"
+  },
+  {
+    "id": "d5-28",
+    "word": "remuneration",
+    "phonetic": "/rɪˌmjuːnəˈreɪʃn/",
+    "pos": "n.",
+    "meaning": "报酬；薪酬；酬金",
+    "example": "Transparent remuneration bands help narrow gender pay gaps within organizations.",
+    "exampleCn": "透明的薪酬区间有助于缩小组织内部的性别薪酬差距。"
+  },
+  {
+    "id": "d5-29",
+    "word": "prospect",
+    "phonetic": "/ˈprɒspekt/",
+    "pos": "n.",
+    "meaning": "前景；展望；可能性",
+    "example": "Graduates in renewable energy engineering enjoy promising long-term career prospects.",
+    "exampleCn": "可再生能源工程专业的毕业生拥有广阔的长期职业前景。"
+  },
+  {
+    "id": "d5-30",
+    "word": "layoff",
+    "phonetic": "/ˈleɪɒf/",
+    "pos": "n.",
+    "meaning": "裁员；临时解雇",
+    "example": "Severance packages and career counseling helped cushion the impact of corporate layoffs.",
+    "exampleCn": "遣散费和职业咨询帮助缓解了企业裁员带来的冲击。"
+  },
+  {
+    "id": "d5-31",
+    "word": "bureaucracy",
+    "phonetic": "/bjʊəˈrɒkrəsi/",
+    "pos": "n.",
+    "meaning": "官僚主义；繁文缛节；官僚机构",
+    "example": "Excessive bureaucracy often delays small business loans for months.",
+    "exampleCn": "过度的繁文缛节常常使小企业贷款延误数月。"
+  },
+  {
+    "id": "d5-32",
+    "word": "legislation",
+    "phonetic": "/ˌledʒɪsˈleɪʃn/",
+    "pos": "n.",
+    "meaning": "立法；法律；法规",
+    "example": "New consumer protection legislation grants buyers a fourteen-day return window.",
+    "exampleCn": "新的消费者保护立法赋予买家十四天的退货期。"
+  },
+  {
+    "id": "d5-33",
+    "word": "jurisdiction",
+    "phonetic": "/ˌdʒʊərɪsˈdɪkʃn/",
+    "pos": "n.",
+    "meaning": "管辖权；司法权；管辖范围",
+    "example": "Cross-border cybercrime poses complex challenges regarding legal jurisdiction.",
+    "exampleCn": "跨境网络犯罪对法律管辖权提出了复杂的挑战。"
+  },
+  {
+    "id": "d5-34",
+    "word": "welfare",
+    "phonetic": "/ˈwelfeə(r)/",
+    "pos": "n.",
+    "meaning": "福利；社会保障；幸福",
+    "example": "Childcare subsidies are a vital component of modern family welfare policies.",
+    "exampleCn": "托儿补贴是现代家庭福利政策的重要组成部分。"
+  },
+  {
+    "id": "d5-35",
+    "word": "pension",
+    "phonetic": "/ˈpenʃn/",
+    "pos": "n.",
+    "meaning": "养老金；退休金；抚恤金",
+    "example": "Raising the retirement age is one option for keeping public pension funds solvent.",
+    "exampleCn": "提高退休年龄是保持公共养老基金偿付能力的选项之一。"
+  },
+  {
+    "id": "d5-36",
+    "word": "suburb",
+    "phonetic": "/ˈsʌbɜːb/",
+    "pos": "n.",
+    "meaning": "郊区；城郊",
+    "example": "Remote work encouraged many young families to move from downtown apartments to suburbs.",
+    "exampleCn": "远程办公促使许多年轻家庭从市中心公寓搬到郊区。"
+  },
+  {
+    "id": "d5-37",
+    "word": "commute",
+    "phonetic": "/kəˈmjuːt/",
+    "pos": "v./n.",
+    "meaning": "通勤；上下班往返",
+    "example": "A shorter daily commute leaves workers with more time for exercise and family.",
+    "exampleCn": "更短的日常通勤让员工有更多时间锻炼身体和陪伴家人。"
+  },
+  {
+    "id": "d5-38",
+    "word": "infrastructure",
+    "phonetic": "/ˈɪnfrəstrʌktʃə(r)/",
+    "pos": "n.",
+    "meaning": "基础设施；公共建设",
+    "example": "Upgrading charging infrastructure is crucial for accelerating electric vehicle adoption.",
+    "exampleCn": "升级充电基础设施对于加速电动汽车普及至关重要。"
+  },
+  {
+    "id": "d5-39",
+    "word": "logistics",
+    "phonetic": "/ləˈdʒɪstɪks/",
+    "pos": "n.",
+    "meaning": "物流；后勤；组织协调",
+    "example": "Cold-chain logistics ensure fresh produce reaches urban supermarkets without spoiling.",
+    "exampleCn": "冷链物流确保新鲜农产品在不变质的情况下送达城市超市。"
+  },
+  {
+    "id": "d5-40",
+    "word": "procurement",
+    "phonetic": "/prəˈkjʊəmənt/",
+    "pos": "n.",
+    "meaning": "采购；获取",
+    "example": "Public procurement rules increasingly favor suppliers with low carbon footprints.",
+    "exampleCn": "公共采购规则越来越青睐碳足迹较低的供应商。"
+  },
+  {
+    "id": "d5-41",
+    "word": "incentivization",
+    "phonetic": "/ɪnˌsentɪvaɪˈzeɪʃn/",
+    "pos": "n.",
+    "meaning": "激励机制；鼓励措施",
+    "example": "Thoughtful incentivization can align employee goals with long-term company sustainability.",
+    "exampleCn": "周全的激励机制可以使员工目标与公司的长期可持续发展保持一致。"
+  },
+  {
+    "id": "d5-42",
+    "word": "productivity",
+    "phonetic": "/ˌprɒdʌkˈtɪvəti/",
+    "pos": "n.",
+    "meaning": "生产力；生产率；工作效率",
+    "example": "Pilot studies of four-day workweeks reported stable or higher overall productivity.",
+    "exampleCn": "每周四天工作制的试点研究报告称，整体生产率保持稳定甚至有所提高。"
+  },
+  {
+    "id": "d5-43",
+    "word": "freelance",
+    "phonetic": "/ˈfriːlɑːns/",
+    "pos": "adj./v.",
+    "meaning": "自由职业的；独立承接业务的",
+    "example": "The gig economy has expanded freelance opportunities for designers and translators.",
+    "exampleCn": "零工经济为设计师和翻译人员拓展了自由职业机会。"
+  },
+  {
+    "id": "d5-44",
+    "word": "apprenticeship",
+    "phonetic": "/əˈprentɪʃɪp/",
+    "pos": "n.",
+    "meaning": "学徒期；学徒制；实习培训",
+    "example": "Paid apprenticeships offer a debt-free pathway into skilled technical careers.",
+    "exampleCn": "带薪学徒制为进入高技能技术职业提供了一条无债务通道。"
+  },
+  {
+    "id": "d5-45",
+    "word": "segregation",
+    "phonetic": "/ˌseɡrɪˈɡeɪʃn/",
+    "pos": "n.",
+    "meaning": "隔离；种族隔离；分离",
+    "example": "Mixed-income housing policies aim to reduce socioeconomic segregation in cities.",
+    "exampleCn": "混合收入住房政策旨在减少城市中的社会经济隔离。"
+  },
+  {
+    "id": "d5-46",
+    "word": "assimilation",
+    "phonetic": "/əˌsɪməˈleɪʃn/",
+    "pos": "n.",
+    "meaning": "同化；吸收；融合",
+    "example": "Language classes play a key role in the social assimilation of new immigrants.",
+    "exampleCn": "语言课程在新移民的社会融入中起着关键作用。"
+  },
+  {
+    "id": "d5-47",
+    "word": "civic",
+    "phonetic": "/ˈsɪvɪk/",
+    "pos": "adj.",
+    "meaning": "公民的；城市的；市政的",
+    "example": "Public libraries serve as vital civic spaces for lifelong learning and community dialogue.",
+    "exampleCn": "公共图书馆是终身学习和社区对话的重要公共空间。"
+  },
+  {
+    "id": "d5-48",
+    "word": "philanthropy",
+    "phonetic": "/fɪˈlænθrəpi/",
+    "pos": "n.",
+    "meaning": "慈善事业；博爱",
+    "example": "Corporate philanthropy funded scholarships for hundreds of underprivileged students.",
+    "exampleCn": "企业慈善事业为数百名贫困学生资助了奖学金。"
+  },
+  {
+    "id": "d5-49",
+    "word": "equity",
+    "phonetic": "/ˈekwəti/",
+    "pos": "n.",
+    "meaning": "公平；公正；股权",
+    "example": "Educational equity ensures every child has access to qualified teachers regardless of zip code.",
+    "exampleCn": "教育公平确保每个孩子无论居住在何处都能获得合格教师的指导。"
+  },
+  {
+    "id": "d5-50",
+    "word": "affluent",
+    "phonetic": "/ˈæfluənt/",
+    "pos": "adj.",
+    "meaning": "富裕的；富足的；丰富的",
+    "example": "Affluent neighborhoods typically feature more green parks and walkable sidewalks.",
+    "exampleCn": "富裕社区通常拥有更多的绿色公园和适合步行的人行道。"
+  }
+]
