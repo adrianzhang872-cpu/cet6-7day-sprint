@@ -53,8 +53,12 @@ function buildQuizOptions(currentWord) {
 }
 
 export default function StudyView({
+  sessionKey,
   title,
   initialWords,
+  initialIndex = 0,
+  initialMode = 'flashcard',
+  initialStats = { known: 0, wrong: 0 },
   state,
   onBack,
   onToggleTheme,
@@ -62,11 +66,13 @@ export default function StudyView({
   onMarkMastered,
   onMarkWrong,
   onRecordCheckIn,
+  onSaveDraft,
+  onClearDraft,
 }) {
-  const [mode, setMode] = useState('flashcard');
+  const [mode, setMode] = useState(initialMode);
   const [queue, setQueue] = useState(() => [...initialWords]);
-  const [index, setIndex] = useState(0);
-  const [sessionStats, setSessionStats] = useState({ known: 0, wrong: 0 });
+  const [index, setIndex] = useState(initialIndex);
+  const [sessionStats, setSessionStats] = useState(initialStats);
 
   // Flashcard state
   const [showExample, setShowExample] = useState(true);
@@ -111,6 +117,21 @@ export default function StudyView({
   useEffect(() => {
     return () => stopSpeech();
   }, []);
+
+  // Persist session draft so user can resume mid-round anytime
+  useEffect(() => {
+    if (!sessionKey) return;
+    if (isFinished) {
+      onClearDraft?.(sessionKey);
+    } else if (queue.length > 0) {
+      onSaveDraft?.(sessionKey, {
+        queueIds: queue.map((w) => w.id),
+        index,
+        mode,
+        stats: sessionStats,
+      });
+    }
+  }, [sessionKey, queue, index, mode, sessionStats, isFinished, onSaveDraft, onClearDraft]);
 
   // Record check-in when session finishes
   useEffect(() => {

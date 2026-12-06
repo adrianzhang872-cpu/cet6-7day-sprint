@@ -253,6 +253,12 @@ export default function HomeView({
             const remaining = dayItem.words.length - masteredInDay;
             const pct = Math.round((masteredInDay / dayItem.words.length) * 100);
             const isCompleted = remaining === 0;
+            const draft = state.drafts?.[`day-${dayItem.day}`];
+            const hasDraft =
+              draft &&
+              Array.isArray(draft.queueIds) &&
+              draft.index > 0 &&
+              draft.index < draft.queueIds.length;
 
             return (
               <button
@@ -300,6 +306,16 @@ export default function HomeView({
                       >
                         <CheckCircle2 className="h-3.5 w-3.5" />
                         已掌握
+                      </span>
+                    ) : hasDraft ? (
+                      <span
+                        className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold"
+                        style={{
+                          background: 'var(--accent-gold-soft)',
+                          color: 'var(--accent-gold)',
+                        }}
+                      >
+                        继续 · 剩 {remaining} 词
                       </span>
                     ) : (
                       <span

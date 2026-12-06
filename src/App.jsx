@@ -21,14 +21,12 @@ function shuffleArray(arr) {
 
 export default function App() {
   const [state, setState] = useState(() => loadState());
-  const [session, setSession] = useState(null); // { title, words }
+  const [session, setSession] = useState(null);
 
-  // Unlock iOS Safari speech synthesis on first user gesture
   useEffect(() => {
     return initSpeechUnlock();
   }, []);
 
-  // Sync dark/light class & theme-color meta tag
   useEffect(() => {
     const root = document.documentElement;
     if (state.theme === 'dark') {
@@ -95,21 +93,92 @@ export default function App() {
     });
   }, []);
 
-  const handleStartDay = useCallback((dayNum) => {
-    const dayMeta = DAYS.find((d) => d.day === dayNum);
-    const words = getWordsForDay(dayNum);
+  const handleSaveDraft = useCallback((sessionKey, draft) => {
+    if (!sessionKey) return;
+    setState((prev) => ({
+      ...prev,
+      drafts: {
+        ...(prev.drafts || {}),
+        [sessionKey]: draft,
+      },
+    }));
+  }, []);
+
+  const handleClearDraft = useCallback((sessionKey) => {
+    if (!sessionKey) return;
     setState((prev) => {
-      const filtered = prev.recentDays.filter((d) => d !== dayNum);
+      if (!prev.drafts || !(sessionKey in prev.drafts)) return prev;
+      const nextDrafts = { ...prev.drafts };
+      delete nextDrafts[sessionKey];
       return {
         ...prev,
-        recentDays: [...filtered, dayNum].slice(-2),
+        drafts: nextDrafts,
       };
     });
-    setSession({
-      title: `Day ${dayNum} · ${dayMeta?.title || ''}`,
-      words,
-    });
   }, []);
+
+  const handleStartDay = useCallback(
+    (dayNum) => {
+      const dayMeta = DAYS.find((d) => d.day === dayNum);
+      const sessionKey = `day-${dayNum}`;
+      const baseTitle = `Day ${dayNum} · ${dayMeta?.title || ''}`;
+
+      setState((prev) => {
+        const filtered = prev.recentDays.filter((d) => d !== dayNum);
+        return {
+          ...prev,
+          recentDays: [...filtered, dayNum].slice(-2),
+        };
+      });
+
+      const draft = state.drafts?.[sessionKey];
+      if (
+        draft &&
+        Array.isArray(draft.queueIds) &&
+        draft.index < draft.queueIds.length
+      ) {
+        const draftWords = draft.queueIds
+          .map((id) => WORD_BY_ID[id])
+          .filter(Boolean);
+        if (draftWords.length > 0 && draft.index < draftWords.length) {
+          setSession({
+            sessionKey,
+            title: baseTitle,
+            words: draftWords,
+            initialIndex: draft.index,
+            initialMode: draft.mode || 'flashcard',
+            initialStats: draft.stats || { known: 0, wrong: 0 },
+          });
+          return;
+        }
+      }
+
+      const allDayWords = getWordsForDay(dayNum);
+      const masteredSet = new Set(state.masteredIds);
+      const unmastered = allDayWords.filter((w) => !masteredSet.has(w.id));
+
+      if (unmastered.length > 0) {
+        setSession({
+          sessionKey,
+          title: baseTitle,
+          words: unmastered,
+          initialIndex: 0,
+          initialMode: 'flashcard',
+          initialStats: { known: 0, wrong: 0 },
+        });
+      } else {
+        setSession({
+          sessionKey,
+          title: `${baseTitle}（复习）`,
+          words: allDayWords,
+          initialIndex: 0,
+          initialMode: 'flashcard',
+          initialStats: { known: 0, wrong: 0 },
+        });
+      }
+    },
+    [state.drafts, state.masteredIds]
+  );
 
   const handleStartReviewTwoDays = useCallback(() => {
     const targetDays =
@@ -120,12 +189,41 @@ export default function App() {
           : [1, 2];
 
     const uniqueDays = Array.from(new Set(targetDays)).sort((a, b) => a - b);
+    const sessionKey = `review-${uniqueDays.join('-')}`;
+    const baseTitle = `复习 Day ${uniqueDays.join(' & ')}`;
+
+    const draft = state.drafts?.[sessionKey];
+    if (
+      draft &&
+      Array.isArray(draft.queueIds) &&
+      draft.index < draft.queueIds.length
+    ) {
+      const draftWords = draft.queueIds
+        .map((id) => WORD_BY_ID[id])
+        .filter(Boolean);
+      if (draftWords.length > 0 && draft.index < draftWords.length) {
+        setSession({
+          sessionKey,
+          title: baseTitle,
+          words: draftWords,
+          initialIndex: draft.index,
+          initialMode: draft.mode || 'flashcard',
+          initialStats: draft.stats || { known: 0, wrong: 0 },
+        });
+        return;
+      }
+    }
+
     const words = shuffleArray(uniqueDays.flatMap((d) => getWordsForDay(d)));
     setSession({
-      title: `复习 Day ${uniqueDays.join(' & ')}`,
+      sessionKey,
+      title: baseTitle,
       words,
+      initialIndex: 0,
+      initialMode: 'flashcard',
+      initialStats: { known: 0, wrong: 0 },
     });
-  }, [state.recentDays]);
+  }, [state.recentDays, state.drafts]);
 
   const handleStartWrongBook = useCallback(() => {
     const words = state.wrongIds
@@ -133,8 +231,12 @@ export default function App() {
       .filter(Boolean);
     if (words.length === 0) return;
     setSession({
+      sessionKey: 'wrong-book',
       title: '错题本专项练',
       words: shuffleArray(words),
+      initialIndex: 0,
+      initialMode: 'flashcard',
+      initialStats: { known: 0, wrong: 0 },
     });
   }, [state.wrongIds]);
 
@@ -146,8 +248,13 @@ export default function App() {
     <div className="app-shell">
       {session ? (
         <StudyView
+          key={session.sessionKey}
+          sessionKey={session.sessionKey}
           title={session.title}
           initialWords={session.words}
+          initialIndex={session.initialIndex}
+          initialMode={session.initialMode}
+          initialStats={session.initialStats}
           state={state}
           onBack={() => setSession(null)}
           onToggleTheme={handleToggleTheme}
@@ -155,6 +262,8 @@ export default function App() {
           onMarkMastered={handleMarkMastered}
           onMarkWrong={handleMarkWrong}
           onRecordCheckIn={handleRecordCheckIn}
+          onSaveDraft={handleSaveDraft}
+          onClearDraft={handleClearDraft}
         />
       ) : (
         <HomeView
